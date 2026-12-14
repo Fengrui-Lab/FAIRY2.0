@@ -292,7 +292,79 @@ body:has(#instance-list[open]){overflow:hidden}
  .registry td:nth-child(2) code{font-size:12px;font-weight:570;text-align:right}
  .registry td:last-child{grid-area:3/1/4/3;font-size:13px}
 }
-</style></head><body><header><div class="bar"><button id="menu" class="icon" aria-label="切换目录"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a href="#overview" class="brand"><svg width="29" height="28" viewBox="0 0 30 28" fill="none"><path d="M2 12 15 5l13 7M2 18l13-7 13 7M2 24l13-7 13 7" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round"/></svg>FAIRY</a><span class="slash">/</span><span class="brandnote">Scenario</span><div class="actions"><button id="help"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M9 4h-6v16h6M15 4h6v16h-6M14 8l-4 8M9 8l6 8"/></svg>符号表</button><button id="copy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg><span>复制链接</span></button></div></div></header><div class="shell"><aside><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input id="query" type="search" autocomplete="off" aria-label="搜索目录" placeholder="搜索目录"><kbd>/</kbd></label><nav><a href="#overview" data-key="overview" class="over"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg>场景组成与演进</a><div class="nested scene-menu"><a href="#scene-model" data-section="scene-model">场景级定义</a><a href="#scene-transition" data-section="scene-transition">联合状态转移</a><a href="#operating-cost" data-section="operating-cost">运营成本</a></div><div class="navrule"></div><div class="branch" data-root="weather"><div class="treeitem"><a href="#weather" data-key="weather"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M6 19a4 4 0 1 1 .3-8 6 6 0 1 1 11.6 1A3.5 3.5 0 1 1 18 19H6ZM4 3l1 2m-4 3h2M9 1v2"/></svg><span>weather</span><small>天气</small></a></div></div><div class="branch" data-root="ontology"><div class="treeitem"><a href="#ontology" data-key="ontology"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>ontology</span><small>本体库</small></a><button class="expand" aria-label="展开或收起本体库" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested"><div class="branch" data-root="ontology/crops"><div class="treeitem"><a href="#ontology/crops" data-key="ontology/crops"><span>crops</span><small>作物</small></a><button class="expand" aria-label="展开或收起作物" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested"><div class="branch" data-root="ontology/crops/maize"><div class="treeitem"><a href="#ontology/crops/maize" data-key="ontology/crops/maize"><span>玉米</span></a><button class="expand" aria-label="展开或收起玉米" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/crops/maize/A"><div class="treeitem"><a href="#ontology/crops/maize/A" data-key="ontology/crops/maize/A"><span>品种 A</span></a></div></div><div class="branch" data-root="ontology/crops/maize/B"><div class="treeitem"><a href="#ontology/crops/maize/B" data-key="ontology/crops/maize/B"><span>品种 B</span></a></div></div></div></div><div class="branch" data-root="ontology/crops/rice"><div class="treeitem"><a href="#ontology/crops/rice" data-key="ontology/crops/rice"><span>水稻</span></a></div></div><div class="branch" data-root="ontology/crops/soybean"><div class="treeitem"><a href="#ontology/crops/soybean" data-key="ontology/crops/soybean"><span>大豆</span></a></div></div></div></div><div class="branch" data-root="ontology/farm"><div class="treeitem"><a href="#ontology/farm" data-key="ontology/farm"><span>farm</span><small>农田</small></a></div></div><div class="branch" data-root="ontology/equipment"><div class="treeitem"><a href="#ontology/equipment" data-key="ontology/equipment"><span>equipment</span><small>装备</small></a><button class="expand" aria-label="展开或收起装备" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/equipment/combine"><div class="treeitem"><a href="#ontology/equipment/combine" data-key="ontology/equipment/combine"><span>联合收割机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav"><div class="treeitem"><a href="#ontology/equipment/uav" data-key="ontology/equipment/uav"><span>无人机</span></a><button class="expand" aria-label="展开或收起无人机" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/equipment/uav/rgb"><div class="treeitem"><a href="#ontology/equipment/uav/rgb" data-key="ontology/equipment/uav/rgb"><span>可见光相机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav/multispectral"><div class="treeitem"><a href="#ontology/equipment/uav/multispectral" data-key="ontology/equipment/uav/multispectral"><span>多光谱相机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav/applicator"><div class="treeitem"><a href="#ontology/equipment/uav/applicator" data-key="ontology/equipment/uav/applicator"><span>施肥与喷药负载</span></a></div></div></div></div><div class="branch" data-root="ontology/equipment/ground_robot"><div class="treeitem"><a href="#ontology/equipment/ground_robot" data-key="ontology/equipment/ground_robot"><span>地面机器人</span></a></div></div><div class="branch" data-root="ontology/equipment/tractor"><div class="treeitem"><a href="#ontology/equipment/tractor" data-key="ontology/equipment/tractor"><span>拖拉机</span></a></div></div><div class="branch" data-root="ontology/equipment/trailer"><div class="treeitem"><a href="#ontology/equipment/trailer" data-key="ontology/equipment/trailer"><span>拖挂车</span></a></div></div></div></div><div class="branch" data-root="ontology/human"><div class="treeitem"><a href="#ontology/human" data-key="ontology/human"><span>human</span><small>人</small></a></div></div><div class="branch" data-root="ontology/infrastructure"><div class="treeitem"><a href="#ontology/infrastructure" data-key="ontology/infrastructure"><span>infrastructure</span><small>设施</small></a><button class="expand" aria-label="展开或收起设施" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/infrastructure/charging_station"><div class="treeitem"><a href="#ontology/infrastructure/charging_station" data-key="ontology/infrastructure/charging_station"><span>充电站</span></a></div></div><div class="branch" data-root="ontology/infrastructure/sensors"><div class="treeitem"><a href="#ontology/infrastructure/sensors" data-key="ontology/infrastructure/sensors"><span>传感器</span></a></div></div><div class="branch" data-root="ontology/infrastructure/dryer"><div class="treeitem"><a href="#ontology/infrastructure/dryer" data-key="ontology/infrastructure/dryer"><span>干燥站</span></a></div></div><div class="branch" data-root="ontology/infrastructure/warehouse"><div class="treeitem"><a href="#ontology/infrastructure/warehouse" data-key="ontology/infrastructure/warehouse"><span>库房</span></a></div></div><div class="branch" data-root="ontology/infrastructure/irrigation"><div class="treeitem"><a href="#ontology/infrastructure/irrigation" data-key="ontology/infrastructure/irrigation"><span>水利灌溉</span></a></div></div></div></div><div class="branch" data-root="ontology/material"><div class="treeitem"><a href="#ontology/material" data-key="ontology/material"><span>material</span><small>材料</small></a><button class="expand" aria-label="展开或收起材料与消耗品" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/material/fertilizer"><div class="treeitem"><a href="#ontology/material/fertilizer" data-key="ontology/material/fertilizer"><span>肥料</span></a></div></div><div class="branch" data-root="ontology/material/pesticide"><div class="treeitem"><a href="#ontology/material/pesticide" data-key="ontology/material/pesticide"><span>农药</span></a></div></div></div></div></div></div></nav><div id="results" hidden></div></aside><button id="mask" aria-label="收起目录"></button><main><article data-page="overview" id="view-overview"><div class="label">FAIRY &nbsp; / &nbsp; SCENARIO</div><div class="scene-title"><h1>场景组成与演进</h1><button id="saveScene" title="下载当前时刻的可编辑矢量图"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 SVG</button></div><figure class="scene-drawing" aria-label="场景组成与时钟推进图"><svg xmlns="http://www.w3.org/2000/svg" class="scene-svg wide" width="940" height="630" viewBox="0 0 940 630" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" role="group" aria-labelledby="wide-title wide-desc">
+html[lang="en"] .scene-svg:not(.en),html[lang="zh-CN"] .scene-svg.en{display:none!important}
+#language{padding:0 10px;gap:6px;font-weight:530;color:#0c654e;border:1px solid #cbded6;border-radius:7px}
+#language svg{width:16px}
+#language:hover{background:#eff8f3;border-color:#9bbbae}
+#copy.copied{color:var(--green)}
+html[lang="en"]{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+html[lang="en"] .treeitem small{display:none}
+html[lang="en"] .treeitem a>span,html[lang="en"] nav .nested .treeitem a>span,html[lang="en"] .branch[data-root="ontology"]>.nested>.branch>.treeitem a span{font:inherit;line-height:1.3;white-space:normal;letter-spacing:0}
+html[lang="en"] .treeitem a{height:auto;min-height:35px;padding-top:3px;padding-bottom:3px;box-sizing:border-box}
+html[lang="en"] .nested .nested .treeitem a{min-height:32px;font-size:13px}
+html[lang="en"] nav>.branch>.treeitem a{min-height:40px}
+html[lang="en"] .treeitem a[aria-current]{font-weight:620}
+html[lang="en"] .scene-menu a{line-height:1.3;padding-block:7.5px}
+html[lang="en"] .scene-section .note,html[lang="en"] .desc,html[lang="en"] .note,html[lang="en"] .scene-example,html[lang="en"] .guide,html[lang="en"] .cost-intro{line-height:1.65}
+html[lang="en"] .rulehead{gap:6px 18px;flex-wrap:wrap}
+html[lang="en"] .rulelinks{flex-wrap:wrap;gap:5px 16px}
+html[lang="en"] h1{gap:5px 15px}
+html[lang="en"] .rulelinks .cost-link,html[lang="en"] .rulelinks .clocklink{white-space:nowrap}
+html[lang="en"] .eqname{padding-right:8px}
+html[lang="en"] .scene-title h1{letter-spacing:-.035em}
+html[lang="en"] .scene-title{gap:8px}
+html[lang="en"] .scene-title #saveScene{white-space:nowrap}
+html[lang="en"] .scene-section .cost-categories{gap:8px 19px}
+html[lang="en"] article[data-page="ontology"] dt,html[lang="en"] dl dt{gap:10px}
+html[lang="en"] .registry td{padding-block:6px}
+html[lang="en"] .scene-svg{font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif}
+html[lang="en"] .nested .nested{margin-left:8px}
+html[lang="en"] .registry-nav button{line-height:1.25}
+html[lang="en"] .crumb{flex-wrap:wrap}
+html[lang="en"] #symbols dl>div{grid-template-columns:146px minmax(0,1fr)}
+@media(max-width:800px){
+ html[lang="en"] article dl>div{grid-template-columns:142px minmax(0,1fr)}
+ html[lang="en"] .formula.steps>div{column-gap:6px}
+}
+@media(max-width:640px){
+ .bar{padding-inline:14px;gap:10px}
+ .brandnote,.slash{display:none}
+ .bar .actions{gap:11px}
+ #language{padding-inline:8px;gap:4px}
+ html[lang="en"] .rulehead h2{font-size:17px}
+ html[lang="en"] .scene-example{padding-inline:12px}
+}
+@media(max-width:515px){
+ #help span,#copy span{display:none}
+ #help,#copy{width:30px}
+ #help svg,#copy svg{width:19px;height:19px}
+ #language{min-width:70px}
+ #copy.copied span{display:block;position:absolute;top:calc(var(--head) + 4px);right:12px;color:white;background:#115643;padding:7px 12px;border-radius:6px}
+ html[lang="en"] article dl>div,html[lang="en"] #symbols dl>div{display:block;padding:10px 0}
+ html[lang="en"] dl dt{margin-bottom:4px;color:var(--green);font-weight:600;gap:7px}
+ html[lang="en"] dl dt em{min-width:0}
+ html[lang="en"] dl dd{line-height:1.55}
+ html[lang="en"] h1 code{font-size:14px}
+ html[lang="en"] h1{font-size:26px}
+ html[lang="en"] .childlinks a{font-size:14px}
+ html[lang="en"] .rulehead .cost-link,html[lang="en"] .rulehead .clocklink{font-size:13px}
+ html[lang="en"] .scene-title{align-items:center}
+ html[lang="en"] .scene-title h1{font-size:clamp(18px,5.45vw,24px)}
+ html[lang="en"] #saveScene{gap:2px;font-size:12px}
+ html[lang="en"] .demo-time{gap:7px}
+ html[lang="en"] .registry td{padding-block:0}
+ html[lang="en"] #instance-list .registry-nav{gap:13px}
+ html[lang="en"] #instance-list [data-case]{font-size:12.5px}
+}
+@media(max-width:354px){
+ .bar{gap:5px;padding-inline:9px}.brand{gap:4px;font-size:16px}.bar .actions{gap:5px}
+ html[lang="en"] #saveScene{font-size:11px}
+ html[lang="en"] #saveScene svg{width:14px}
+ html[lang="en"] .rulehead .clocklink,html[lang="en"] .rulehead .cost-link{font-size:12px}
+}
+
+html[lang="en"] h1 code.same-name{display:none}
+</style></head><body><header><div class="bar"><button id="menu" class="icon" aria-label="切换目录"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M3 6h18M3 12h18M3 18h18"/></svg></button><a href="#overview" class="brand"><svg width="29" height="28" viewBox="0 0 30 28" fill="none"><path d="M2 12 15 5l13 7M2 18l13-7 13 7M2 24l13-7 13 7" stroke="currentColor" stroke-width="3.3" stroke-linejoin="round"/></svg>FAIRY</a><span class="slash">/</span><span class="brandnote">Scenario</span><div class="actions"><button id="language" type="button" lang="en" aria-label="Switch to English"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18"/></svg><span>English</span></button><button id="help" aria-label="符号表" title="符号表"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M9 4h-6v16h6M15 4h6v16h-6M14 8l-4 8M9 8l6 8"/></svg><span>符号表</span></button><button id="copy" aria-label="复制链接" title="复制链接"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/></svg><span>复制链接</span></button></div></div></header><div class="shell"><aside><label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-2 5 6 6"/></svg><input id="query" type="search" autocomplete="off" aria-label="搜索目录" placeholder="搜索目录"><kbd>/</kbd></label><nav><a href="#overview" data-key="overview" class="over"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg>场景组成与演进</a><div class="nested scene-menu"><a href="#scene-model" data-section="scene-model">场景级定义</a><a href="#scene-transition" data-section="scene-transition">联合状态转移</a><a href="#operating-cost" data-section="operating-cost">运营成本</a></div><div class="navrule"></div><div class="branch" data-root="weather"><div class="treeitem"><a href="#weather" data-key="weather"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M6 19a4 4 0 1 1 .3-8 6 6 0 1 1 11.6 1A3.5 3.5 0 1 1 18 19H6ZM4 3l1 2m-4 3h2M9 1v2"/></svg><span>weather</span><small>天气</small></a></div></div><div class="branch" data-root="ontology"><div class="treeitem"><a href="#ontology" data-key="ontology"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>ontology</span><small>本体库</small></a><button class="expand" aria-label="展开或收起本体库" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested"><div class="branch" data-root="ontology/crops"><div class="treeitem"><a href="#ontology/crops" data-key="ontology/crops"><span>crops</span><small>作物</small></a><button class="expand" aria-label="展开或收起作物" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested"><div class="branch" data-root="ontology/crops/maize"><div class="treeitem"><a href="#ontology/crops/maize" data-key="ontology/crops/maize"><span>玉米</span></a><button class="expand" aria-label="展开或收起玉米" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/crops/maize/A"><div class="treeitem"><a href="#ontology/crops/maize/A" data-key="ontology/crops/maize/A"><span>品种 A</span></a></div></div><div class="branch" data-root="ontology/crops/maize/B"><div class="treeitem"><a href="#ontology/crops/maize/B" data-key="ontology/crops/maize/B"><span>品种 B</span></a></div></div></div></div><div class="branch" data-root="ontology/crops/rice"><div class="treeitem"><a href="#ontology/crops/rice" data-key="ontology/crops/rice"><span>水稻</span></a></div></div><div class="branch" data-root="ontology/crops/soybean"><div class="treeitem"><a href="#ontology/crops/soybean" data-key="ontology/crops/soybean"><span>大豆</span></a></div></div></div></div><div class="branch" data-root="ontology/farm"><div class="treeitem"><a href="#ontology/farm" data-key="ontology/farm"><span>farm</span><small>农田</small></a></div></div><div class="branch" data-root="ontology/equipment"><div class="treeitem"><a href="#ontology/equipment" data-key="ontology/equipment"><span>equipment</span><small>装备</small></a><button class="expand" aria-label="展开或收起装备" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/equipment/combine"><div class="treeitem"><a href="#ontology/equipment/combine" data-key="ontology/equipment/combine"><span>联合收割机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav"><div class="treeitem"><a href="#ontology/equipment/uav" data-key="ontology/equipment/uav"><span>无人机</span></a><button class="expand" aria-label="展开或收起无人机" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/equipment/uav/rgb"><div class="treeitem"><a href="#ontology/equipment/uav/rgb" data-key="ontology/equipment/uav/rgb"><span>可见光相机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav/multispectral"><div class="treeitem"><a href="#ontology/equipment/uav/multispectral" data-key="ontology/equipment/uav/multispectral"><span>多光谱相机</span></a></div></div><div class="branch" data-root="ontology/equipment/uav/applicator"><div class="treeitem"><a href="#ontology/equipment/uav/applicator" data-key="ontology/equipment/uav/applicator"><span>施肥与喷药负载</span></a></div></div></div></div><div class="branch" data-root="ontology/equipment/ground_robot"><div class="treeitem"><a href="#ontology/equipment/ground_robot" data-key="ontology/equipment/ground_robot"><span>地面机器人</span></a></div></div><div class="branch" data-root="ontology/equipment/tractor"><div class="treeitem"><a href="#ontology/equipment/tractor" data-key="ontology/equipment/tractor"><span>拖拉机</span></a></div></div><div class="branch" data-root="ontology/equipment/trailer"><div class="treeitem"><a href="#ontology/equipment/trailer" data-key="ontology/equipment/trailer"><span>拖挂车</span></a></div></div></div></div><div class="branch" data-root="ontology/human"><div class="treeitem"><a href="#ontology/human" data-key="ontology/human"><span>human</span><small>人</small></a></div></div><div class="branch" data-root="ontology/infrastructure"><div class="treeitem"><a href="#ontology/infrastructure" data-key="ontology/infrastructure"><span>infrastructure</span><small>设施</small></a><button class="expand" aria-label="展开或收起设施" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/infrastructure/charging_station"><div class="treeitem"><a href="#ontology/infrastructure/charging_station" data-key="ontology/infrastructure/charging_station"><span>充电站</span></a></div></div><div class="branch" data-root="ontology/infrastructure/sensors"><div class="treeitem"><a href="#ontology/infrastructure/sensors" data-key="ontology/infrastructure/sensors"><span>传感器</span></a></div></div><div class="branch" data-root="ontology/infrastructure/dryer"><div class="treeitem"><a href="#ontology/infrastructure/dryer" data-key="ontology/infrastructure/dryer"><span>干燥站</span></a></div></div><div class="branch" data-root="ontology/infrastructure/warehouse"><div class="treeitem"><a href="#ontology/infrastructure/warehouse" data-key="ontology/infrastructure/warehouse"><span>库房</span></a></div></div><div class="branch" data-root="ontology/infrastructure/irrigation"><div class="treeitem"><a href="#ontology/infrastructure/irrigation" data-key="ontology/infrastructure/irrigation"><span>水利灌溉</span></a></div></div></div></div><div class="branch" data-root="ontology/material"><div class="treeitem"><a href="#ontology/material" data-key="ontology/material"><span>material</span><small>材料</small></a><button class="expand" aria-label="展开或收起材料与消耗品" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="arrow"><path d="m9 6 6 6-6 6"/></svg></button></div><div class="nested" hidden><div class="branch" data-root="ontology/material/fertilizer"><div class="treeitem"><a href="#ontology/material/fertilizer" data-key="ontology/material/fertilizer"><span>肥料</span></a></div></div><div class="branch" data-root="ontology/material/pesticide"><div class="treeitem"><a href="#ontology/material/pesticide" data-key="ontology/material/pesticide"><span>农药</span></a></div></div></div></div></div></div></nav><div id="results" hidden></div></aside><button id="mask" aria-label="收起目录"></button><main><article data-page="overview" id="view-overview"><div class="label">FAIRY &nbsp; / &nbsp; SCENARIO</div><div class="scene-title"><h1>场景组成与演进</h1><button id="saveScene" title="下载当前时刻的可编辑矢量图"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class=""><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>下载 SVG</button></div><figure class="scene-drawing" aria-label="场景组成与时钟推进图"><svg xmlns="http://www.w3.org/2000/svg" class="scene-svg wide" width="940" height="630" viewBox="0 0 940 630" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" role="group" aria-labelledby="wide-title wide-desc">
 <title id="wide-title">FAIRY 场景组成与外部时钟驱动的状态演进</title>
 <desc id="wide-desc">从本体库选择农场与作物的规格并创建有独立编号的实例，如农田 plot-1、拖拉机 tractor-1、传感器 crop_sensor-1 与种子 seeds-1。另按地区和日期接入天气序列。外部时钟独立推进，场景运行方只能调节流速。智能体对时间只读，可提交农事指令。本体定义实例的转移与输出。场景维护实例及关系，联合更新状态，汇集输出和实际计量。演示中没有农事指令，各实例依然更新，结果同步生效。图中每步为一个模拟日。</desc>
 <rect width="940" height="630" fill="#ffffff"/>
@@ -717,6 +789,426 @@ body:has(#instance-list[open]){overflow:hidden}
 <text x="196" y="832" font-size="15" font-weight="520" fill="#08644f" text-anchor="middle" ><tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> 进入下一步</text>
 </g>
 </g>
+</svg><svg xmlns="http://www.w3.org/2000/svg" class="scene-svg en wide" lang="en" width="940" height="630" viewBox="0 0 940 630" font-family="Arial,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" role="group" aria-labelledby="en-wide-title en-wide-desc">
+<title id="en-wide-title">FAIRY scenario structure and state transitions</title>
+<desc id="en-wide-desc">The scenario creates instances from library specifications and loads daily weather by location. An external clock advances independently of the agent. Only the scenario operator can adjust its rate. Each step updates the state and links of all instances, even without farm commands. The agent observes only visible outputs. Measured usage determines costs. One step represents a simulated day.</desc>
+<rect width="940" height="630" fill="#ffffff"/>
+<g id="en-wide-composition">
+<path d="M3 23H208M732 23H937" fill="none" stroke="#d5e5dd" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="281.5" y="30" font-size="21" font-weight="620" fill="#16372e" text-anchor="middle" >Scenario</text>
+<text x="354" y="30" font-size="21" font-weight="620" fill="#739285" text-anchor="middle" >=</text>
+<text x="407.65" y="30" font-size="21" font-weight="620" fill="#08644f" text-anchor="middle" >Farm</text>
+<text x="458.4" y="30" font-size="21" font-weight="620" fill="#739285" text-anchor="middle" >+</text>
+<a href="#weather" aria-label="Weather" class="figlink">
+<rect x="494.35" y="3" width="76" height="36" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="532.35" y="30" font-size="21" font-weight="620" fill="#216796" text-anchor="middle" >Weather</text>
+</a>
+<text x="607.75" y="30" font-size="21" font-weight="620" fill="#739285" text-anchor="middle" >+</text>
+<a href="#ontology/crops" aria-label="Crops" class="figlink">
+<rect x="637.9" y="3" width="76" height="36" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="675.9" y="30" font-size="21" font-weight="620" fill="#08644f" text-anchor="middle" >Crops</text>
+</a>
+</g>
+<g id="en-wide-ontology">
+<rect x="3" y="54" width="537" height="156" rx="11" fill="#f3f9f6" stroke="#accec0" stroke-width="1.3" />
+<a href="#ontology" aria-label="Ontology library and instance interface" class="figlink">
+<rect x="14" y="62" width="205" height="34" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(22 69) scale(0.9166666666666666)">
+<path d="M2 7 12 2 22 7 12 12ZM2 12l10 5 10-5M2 17l10 5 10-5" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="54" y="87" font-size="18" font-weight="640" fill="#08644f" text-anchor="start" >Ontology library</text>
+<g class="exit-mark" transform="translate(204 74) scale(0.5416666666666666)">
+<path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</a>
+<text x="521" y="86" font-size="15" font-weight="470" fill="#546e66" text-anchor="end" >Select spec <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">p</tspan></text>
+<path d="M21 102h501" fill="none" stroke="#cde2d8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="pictogram" transform="translate(22 123) scale(0.8333333333333334)">
+<path d="M3 6h18v13H3zM3 11h18M7 19l3-8M16 19l-3-8M3 15l4-4M21 15l-4-4" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="49" y="139" font-size="16" font-weight="610" fill="#16372e" text-anchor="start" >Farm</text>
+<a href="#ontology/farm" aria-label="Fields" class="figlink">
+<rect x="115" y="119" width="54" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="142" y="139" font-size="14" font-weight="500" fill="#08644f" text-anchor="middle" >Fields</text>
+</a>
+<text x="175" y="139" font-size="13" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/equipment" aria-label="Equipment" class="figlink">
+<rect x="184" y="119" width="86" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="227" y="139" font-size="14" font-weight="500" fill="#08644f" text-anchor="middle" >Equipment</text>
+</a>
+<text x="277" y="139" font-size="13" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/infrastructure" aria-label="Facilities" class="figlink">
+<rect x="286" y="119" width="68" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="320" y="139" font-size="14" font-weight="500" fill="#08644f" text-anchor="middle" >Facilities</text>
+</a>
+<text x="360" y="139" font-size="13" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/material" aria-label="Materials" class="figlink">
+<rect x="366.5" y="119" width="73" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="403" y="139" font-size="14" font-weight="500" fill="#08644f" text-anchor="middle" >Materials</text>
+</a>
+<text x="447" y="139" font-size="13" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/human" aria-label="People" class="figlink">
+<rect x="455" y="119" width="54" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="482" y="139" font-size="14" font-weight="500" fill="#08644f" text-anchor="middle" >People</text>
+</a>
+<a href="#ontology/crops" aria-label="Crop library" class="figlink">
+<rect x="17" y="160" width="507" height="33" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(22 167) scale(0.8333333333333334)">
+<path d="M12 22v-7M12 15C6 15 3 12 3 7c5 0 9 2 9 8ZM12 12C12 5 16 3 21 3c0 6-3 9-9 9Z" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="49" y="183" font-size="16" font-weight="610" fill="#16372e" text-anchor="start" >Crops</text>
+<text x="124" y="183" font-size="14.5" font-weight="490" fill="#08644f" text-anchor="start" >Species   →   Cultivar   →   Growth engine and parameters</text>
+</a>
+</g>
+<g id="en-wide-weather">
+<rect x="562" y="54" width="375" height="156" rx="11" fill="#f2f8fc" stroke="#b5d3e7" stroke-width="1.3" />
+<a href="#weather" aria-label="Historical weather reanalysis via PCSE" class="figlink">
+<rect x="570" y="62" width="359" height="140" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(580 67) scale(0.9583333333333334)">
+<path d="M6 20a4 4 0 0 1-.1-8 6.3 6.3 0 0 1 12.4 1A3.5 3.5 0 1 1 18 20ZM3 9a4 4 0 0 1 5-5M2 3l1 1M7 1v1M1 7h1" fill="none" stroke="#216796" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="613" y="87" font-size="18" font-weight="640" fill="#216796" text-anchor="start" >Weather</text>
+<g class="exit-mark" transform="translate(697 74) scale(0.5416666666666666)">
+<path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#216796" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="918" y="86" font-size="14.5" font-weight="470" fill="#4b7187" text-anchor="end" >Location and dates</text>
+<path d="M580 102h339" fill="none" stroke="#d2e4ef" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="582" y="135" font-size="15" font-weight="490" fill="#254c65" text-anchor="start" >Daily historical reanalysis data via PCSE</text>
+<g class="day-cell" data-slot="0">
+<rect x="583" y="155" width="51" height="33" rx="5" fill="#216796" stroke="none" stroke-width="1.3" />
+<text x="609" y="176" font-size="19" font-weight="400" fill="white" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="1">
+<rect x="639" y="155" width="51" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="665" y="176" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="2">
+<rect x="695" y="155" width="51" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="721" y="176" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="2">2</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="3">
+<rect x="751" y="155" width="51" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="777" y="176" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="3">3</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="4">
+<rect x="807" y="155" width="51" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="833" y="176" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="4">4</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<text x="886" y="174" font-size="21" font-weight="600" fill="#216796" text-anchor="middle" >···</text>
+</a>
+</g>
+<g id="en-wide-init">
+<path d="M106 211V236" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(106 242) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<text x="121" y="232" font-size="14" font-weight="530" fill="#08644f" text-anchor="start" >Create instances from specs</text>
+<path d="M106 410V437" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path transform="translate(106 444) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<text x="121" y="433" font-size="14.5" font-weight="530" fill="#08644f" text-anchor="start" >Set initial state <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="115%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</g>
+<g id="en-wide-instances">
+<g class="show-instances" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="instance-list" aria-label="View all 12 initial instances on the Harbin soybean farm">
+<rect x="3" y="243" width="388" height="166" rx="10" fill="#fbfdfb" stroke="#92bfad" stroke-width="1.3" class="instances-bg"/>
+<text x="18" y="271" font-size="15.7" font-weight="650" fill="#16372e" text-anchor="start" >Instances</text>
+<text x="106" y="270" font-size="13" font-weight="460" fill="#546e66" text-anchor="start" >Harbin · Before sowing</text>
+<text x="377" y="270" font-size="13.7" font-weight="560" fill="#08644f" text-anchor="end" class="instance-action">View all 12 ›</text>
+<path d="M17 284h360" fill="none" stroke="#cee3d7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="18" y="310" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Field</text>
+<text x="90" y="310" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">plot-1</text>
+<text x="377" y="310" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >64 ridges · 30% VWC</text>
+<text x="18" y="338" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Tractor</text>
+<text x="90" y="338" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">tractor-1</text>
+<text x="377" y="338" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Works on plot-1</text>
+<text x="18" y="366" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Sensor</text>
+<text x="90" y="366" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">crop_sensor-1</text>
+<text x="377" y="366" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Monitors plot-1</text>
+<text x="18" y="394" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Soybean</text>
+<text x="90" y="394" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">seeds-1</text>
+<text x="377" y="394" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Heinong 58 · 1M seeds</text>
+</g>
+</g>
+<g id="en-wide-external-clock">
+<rect x="407" y="243" width="195" height="166" rx="10" fill="#fff8eb" stroke="#deb778" stroke-width="1.3" />
+<g class="pictogram" transform="translate(424 262) scale(0.9583333333333334)">
+<path d="M21.5 12a9.5 9.5 0 1 1-19 0 9.5 9.5 0 1 1 19 0ZM12 6v6l4 2.5" fill="none" stroke="#905614" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="450" y="280" font-size="15.2" font-weight="630" fill="#905614" text-anchor="start" >Independent clock</text>
+<path d="M422 295H587" fill="none" stroke="#ebd7b3" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="504.5" y="328" font-size="21" font-weight="400" fill="#905614" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan> + Δ<tspan font-style="italic">t</tspan> = <tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+<text x="504.5" y="362" font-size="14" font-weight="520" fill="#905614" text-anchor="middle" >Operator sets speed</text>
+<rect x="426" y="383" width="157" height="5" rx="2.5" fill="#f0dfbe" stroke="none" stroke-width="1.3" />
+<rect x="426" y="383" width="2" height="5" rx="2.5" fill="#ba7a2d" stroke="none" stroke-width="1.3" class="time-bar" data-span="157"/>
+<path d="M504 410V437" fill="none" stroke="#ba7a2d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(504 444) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#ba7a2d"/>
+</g>
+<g id="en-wide-inputs">
+<path d="M742 211V236" fill="none" stroke="#5089b0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(742 242) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#5089b0"/>
+<text x="754" y="232" font-size="14" font-weight="500" fill="#216796" text-anchor="start" >Date <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> → <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<rect x="619" y="243" width="318" height="65" rx="9" fill="#f2f8fc" stroke="#b5d3e7" stroke-width="1.3" />
+<text x="778" y="269" font-size="16.5" font-weight="610" fill="#216796" text-anchor="middle" >Weather input <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">W</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<text x="778" y="294" font-size="14.8" font-weight="460" fill="#216796" text-anchor="middle" >Weather for each plot at this step</text>
+<path d="M635 309V437" fill="none" stroke="#5089b0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(635 444) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#5089b0"/>
+</g>
+<g id="en-wide-agent">
+<rect x="671" y="326" width="266" height="76" rx="9" fill="#f7f9fa" stroke="#cbd8de" stroke-width="1.3" />
+<text x="804" y="355" font-size="16" font-weight="620" fill="#516373" text-anchor="middle" >Agent · Read-only clock</text>
+<text x="804" y="383" font-size="16" font-weight="480" fill="#516373" text-anchor="middle" >Commands <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">U</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> = ∅</text>
+<path d="M689 403V437" fill="none" stroke="#748c99" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path transform="translate(689 444) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#748c99"/>
+<text x="700" y="429" font-size="12.1" font-weight="470" fill="#516373" text-anchor="start" >Optional command</text>
+<path d="M830 445V410" fill="none" stroke="#748c99" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(830 403) rotate(-90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#748c99"/>
+<text x="843" y="429" font-size="12.5" font-weight="470" fill="#516373" text-anchor="start" >Observation</text>
+</g>
+<g transform="translate(0 62)">
+<g id="en-wide-current">
+<rect x="3" y="384" width="207" height="99" rx="10" fill="#ffffff" stroke="#92bfad" stroke-width="1.3" />
+<a href="#scene-model" aria-label="Scenario state and relationships" class="figlink">
+<rect x="4" y="385" width="205" height="97" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="106.5" y="423" font-size="19" font-weight="630" fill="#16372e" text-anchor="middle" >State <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<text x="106.5" y="456" font-size="14.5" font-weight="490" fill="#08644f" text-anchor="middle" >Instances, states, links</text>
+</a>
+<path d="M211 433H242" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(248 433) rotate(0)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+</g>
+<g id="en-wide-update">
+<a href="#scene-transition" aria-label="Joint transition and ontology interface" class="figlink">
+<rect x="250" y="384" width="456" height="99" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<rect x="250" y="384" width="456" height="99" rx="10" fill="#105747" stroke="#105747" stroke-width="1.3" />
+<text x="478" y="419" font-size="16" font-weight="550" fill="white" text-anchor="middle" >Run <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">f</tspan> and <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">h</tspan> without waiting for the agent</text>
+<text x="478" y="458" font-size="22" font-weight="400" fill="white" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" >(<tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan>, <tspan font-style="italic">Y</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, <tspan font-style="italic">Z</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>) = <tspan font-style="italic">F</tspan><tspan font-size="68%" dy="0.31em">Σ</tspan><tspan dy="-0.211em">(</tspan><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, ∅, <tspan font-style="italic">W</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>; <tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, Δ<tspan font-style="italic">t</tspan>)</text>
+</a>
+<path d="M707 404H738" fill="none" stroke="#82959e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(744 404) rotate(0)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#82959e"/>
+<path d="M707 459H738" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(744 459) rotate(0)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+</g>
+<g id="en-wide-commit">
+<rect x="746" y="384" width="191" height="41" rx="8" fill="#f7f9fa" stroke="#d4dde2" stroke-width="1.3" />
+<text x="841.5" y="410" font-size="15.5" font-weight="500" fill="#516373" text-anchor="middle" >Visible part of <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">Y</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<rect x="746" y="435" width="191" height="48" rx="8" fill="#eaf6f0" stroke="#92bfad" stroke-width="1.3" />
+<text x="841.5" y="465" font-size="15.5" font-weight="620" fill="#08644f" text-anchor="middle" >Next state <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</g>
+<g id="en-wide-cost">
+<path d="M478 484V496" fill="none" stroke="#82959e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(478 502) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#82959e"/>
+<a href="#operating-cost" aria-label="Operating costs for this step" class="figlink">
+<rect x="344" y="503" width="268" height="32" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<rect x="344" y="503" width="268" height="32" rx="7" fill="#f7f9fa" stroke="#d4dde2" stroke-width="1.3" />
+<text x="478" y="525" font-size="15" font-weight="510" fill="#516373" text-anchor="middle" >Usage <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">Z</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan>  →  Step cost <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">ΔC</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</a>
+</g>
+<g id="en-wide-feedback">
+<path d="M841 484V530Q841 545 826 545H121Q106 545 106 530V492" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(106 485) rotate(-90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<rect x="134" y="524" width="180" height="32" rx="0" fill="white" stroke="none" stroke-width="1.3" />
+<text x="224" y="550" font-size="15" font-weight="540" fill="#08644f" text-anchor="middle" ><tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> starts the next step</text>
+</g>
+</g>
+</svg><svg xmlns="http://www.w3.org/2000/svg" class="scene-svg en narrow" lang="en" width="392" height="1020" viewBox="0 0 392 1020" font-family="Arial,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif" role="group" aria-labelledby="en-narrow-title en-narrow-desc">
+<title id="en-narrow-title">FAIRY scenario structure and state transitions</title>
+<desc id="en-narrow-desc">The scenario creates instances from library specifications and loads daily weather by location. An external clock advances independently of the agent. Only the scenario operator can adjust its rate. Each step updates the state and links of all instances, even without farm commands. The agent observes only visible outputs. Measured usage determines costs. One step represents a simulated day.</desc>
+<rect width="392" height="1020" fill="#ffffff"/>
+<g id="en-narrow-composition">
+<text x="60.79999999999998" y="28" font-size="16.7" font-weight="620" fill="#16372e" text-anchor="middle" >Scenario</text>
+<text x="112.8" y="28" font-size="16.7" font-weight="620" fill="#739285" text-anchor="middle" >=</text>
+<text x="151.28" y="28" font-size="16.7" font-weight="620" fill="#08644f" text-anchor="middle" >Farm</text>
+<text x="187.68" y="28" font-size="16.7" font-weight="620" fill="#739285" text-anchor="middle" >+</text>
+<a href="#weather" aria-label="Weather" class="figlink">
+<rect x="202.72" y="3" width="76" height="36" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="240.72" y="28" font-size="16.7" font-weight="620" fill="#216796" text-anchor="middle" >Weather</text>
+</a>
+<text x="294.8" y="28" font-size="16.7" font-weight="620" fill="#739285" text-anchor="middle" >+</text>
+<a href="#ontology/crops" aria-label="Crops" class="figlink">
+<rect x="305.68" y="3" width="76" height="36" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="343.68" y="28" font-size="16.7" font-weight="620" fill="#08644f" text-anchor="middle" >Crops</text>
+</a>
+</g>
+<g id="en-narrow-ontology">
+<rect x="3" y="49" width="386" height="141" rx="11" fill="#f3f9f6" stroke="#accec0" stroke-width="1.3" />
+<a href="#ontology" aria-label="Ontology library and instance interface" class="figlink">
+<rect x="14" y="57" width="205" height="34" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(22 64) scale(0.9166666666666666)">
+<path d="M2 7 12 2 22 7 12 12ZM2 12l10 5 10-5M2 17l10 5 10-5" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="54" y="82" font-size="18" font-weight="640" fill="#08644f" text-anchor="start" >Ontology library</text>
+<g class="exit-mark" transform="translate(204 69) scale(0.5416666666666666)">
+<path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+</a>
+<text x="370" y="81" font-size="15" font-weight="470" fill="#546e66" text-anchor="end" >Select spec <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">p</tspan></text>
+<path d="M21 97h350" fill="none" stroke="#cde2d8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<g class="pictogram" transform="translate(22 112) scale(0.8333333333333334)">
+<path d="M3 6h18v13H3zM3 11h18M7 19l3-8M16 19l-3-8M3 15l4-4M21 15l-4-4" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="49" y="128" font-size="13.4" font-weight="610" fill="#16372e" text-anchor="start" >Farm</text>
+<a href="#ontology/farm" aria-label="Fields" class="figlink">
+<rect x="90" y="108" width="42" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="111" y="128" font-size="11.7" font-weight="500" fill="#08644f" text-anchor="middle" >Fields</text>
+</a>
+<text x="136" y="128" font-size="11" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/equipment" aria-label="Equipment" class="figlink">
+<rect x="141.5" y="108" width="65" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="174" y="128" font-size="11.7" font-weight="500" fill="#08644f" text-anchor="middle" >Equipment</text>
+</a>
+<text x="212" y="128" font-size="11" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/infrastructure" aria-label="Facilities" class="figlink">
+<rect x="216.5" y="108" width="55" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="244" y="128" font-size="11.7" font-weight="500" fill="#08644f" text-anchor="middle" >Facilities</text>
+</a>
+<text x="276" y="128" font-size="11" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/material" aria-label="Materials" class="figlink">
+<rect x="278.5" y="108" width="57" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="307" y="128" font-size="11.7" font-weight="500" fill="#08644f" text-anchor="middle" >Materials</text>
+</a>
+<text x="339" y="128" font-size="11" font-weight="450" fill="#709583" text-anchor="middle" >+</text>
+<a href="#ontology/human" aria-label="People" class="figlink">
+<rect x="342" y="108" width="42" height="30" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="363" y="128" font-size="11.7" font-weight="500" fill="#08644f" text-anchor="middle" >People</text>
+</a>
+<a href="#ontology/crops" aria-label="Crop library" class="figlink">
+<rect x="17" y="145" width="356" height="33" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(22 152) scale(0.8333333333333334)">
+<path d="M12 22v-7M12 15C6 15 3 12 3 7c5 0 9 2 9 8ZM12 12C12 5 16 3 21 3c0 6-3 9-9 9Z" fill="none" stroke="#08644f" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="49" y="168" font-size="13.4" font-weight="610" fill="#16372e" text-anchor="start" >Crops</text>
+<text x="104" y="168" font-size="12.6" font-weight="490" fill="#08644f" text-anchor="start" >Species → Cultivar → Engine and parameters</text>
+</a>
+</g>
+<g id="en-narrow-init">
+<path d="M87 191V216" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(87 222) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<text x="97" y="212" font-size="14.5" font-weight="500" fill="#08644f" text-anchor="start" >Create instances and links for <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="112%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</g>
+<g id="en-narrow-instances">
+<g class="show-instances" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="instance-list" aria-label="View all 12 initial instances on the Harbin soybean farm">
+<rect x="3" y="223" width="386" height="166" rx="10" fill="#fbfdfb" stroke="#92bfad" stroke-width="1.3" class="instances-bg"/>
+<text x="18" y="251" font-size="15.7" font-weight="650" fill="#16372e" text-anchor="start" >Instances</text>
+<text x="106" y="250" font-size="13" font-weight="460" fill="#546e66" text-anchor="start" >Harbin · Before sowing</text>
+<text x="375" y="250" font-size="13.7" font-weight="560" fill="#08644f" text-anchor="end" class="instance-action">View all 12 ›</text>
+<path d="M17 264h358" fill="none" stroke="#cee3d7" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="18" y="290" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Field</text>
+<text x="90" y="290" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">plot-1</text>
+<text x="375" y="290" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >64 ridges · 30% VWC</text>
+<text x="18" y="318" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Tractor</text>
+<text x="90" y="318" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">tractor-1</text>
+<text x="375" y="318" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Works on plot-1</text>
+<text x="18" y="346" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Sensor</text>
+<text x="90" y="346" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">crop_sensor-1</text>
+<text x="375" y="346" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Monitors plot-1</text>
+<text x="18" y="374" font-size="13.4" font-weight="520" fill="#16372e" text-anchor="start" >Soybean</text>
+<text x="90" y="374" font-size="13.1" font-weight="510" fill="#08644f" text-anchor="start" font-family="Menlo,Consolas,monospace">seeds-1</text>
+<text x="375" y="374" font-size="13" font-weight="460" fill="#546e66" text-anchor="end" >Heinong 58 · 1M seeds</text>
+</g>
+</g>
+<g transform="translate(0 164)">
+<g id="en-narrow-weather">
+<rect x="3" y="236" width="386" height="138" rx="11" fill="#f2f8fc" stroke="#b5d3e7" stroke-width="1.3" />
+<a href="#weather" aria-label="Historical weather reanalysis via PCSE" class="figlink">
+<rect x="11" y="244" width="370" height="122" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<g class="pictogram" transform="translate(21 249) scale(0.9583333333333334)">
+<path d="M6 20a4 4 0 0 1-.1-8 6.3 6.3 0 0 1 12.4 1A3.5 3.5 0 1 1 18 20ZM3 9a4 4 0 0 1 5-5M2 3l1 1M7 1v1M1 7h1" fill="none" stroke="#216796" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="54" y="269" font-size="18" font-weight="640" fill="#216796" text-anchor="start" >Weather</text>
+<g class="exit-mark" transform="translate(138 256) scale(0.5416666666666666)">
+<path d="M5 19 19 5M6 5h13v13" fill="none" stroke="#216796" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+</g>
+<text x="370" y="268" font-size="14.5" font-weight="470" fill="#4b7187" text-anchor="end" >Location and dates</text>
+<path d="M21 284h350" fill="none" stroke="#d2e4ef" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="23" y="312" font-size="14.6" font-weight="490" fill="#254c65" text-anchor="start" >Daily historical reanalysis data via PCSE</text>
+<g class="day-cell" data-slot="0">
+<rect x="24.000000000000004" y="325" width="52.833333333333336" height="33" rx="5" fill="#216796" stroke="none" stroke-width="1.3" />
+<text x="50.91666666666667" y="346" font-size="19" font-weight="400" fill="white" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="1">
+<rect x="81.83333333333333" y="325" width="52.833333333333336" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="108.75" y="346" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="2">
+<rect x="139.66666666666669" y="325" width="52.833333333333336" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="166.58333333333334" y="346" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="2">2</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="3">
+<rect x="197.50000000000003" y="325" width="52.833333333333336" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="224.41666666666669" y="346" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="3">3</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<g class="day-cell" data-slot="4">
+<rect x="255.33333333333334" y="325" width="52.833333333333336" height="33" rx="5" fill="#e1eff8" stroke="none" stroke-width="1.3" />
+<text x="282.25" y="346" font-size="19" font-weight="400" fill="#216796" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="4">4</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+</g>
+<text x="337.0833333333333" y="344" font-size="21" font-weight="600" fill="#216796" text-anchor="middle" >···</text>
+</a>
+</g>
+<g id="en-narrow-inputs">
+<path d="M196 376V414" fill="none" stroke="#5089b0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(196 421) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#5089b0"/>
+<text x="208" y="403" font-size="13.8" font-weight="480" fill="#216796" text-anchor="start" >Date <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> → <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">w</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<rect x="3" y="423" width="129" height="99" rx="9" fill="#fff8eb" stroke="#deb778" stroke-width="1.3" />
+<text x="67.5" y="446" font-size="14" font-weight="620" fill="#905614" text-anchor="middle" >External clock</text>
+<text x="67.5" y="472" font-size="17" font-weight="400" fill="#905614" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" ><tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan> + Δ<tspan font-style="italic">t</tspan> = <tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></text>
+<text x="67.5" y="496" font-size="11.8" font-weight="510" fill="#905614" text-anchor="middle" >Operator sets speed</text>
+<rect x="16" y="506" width="103" height="4" rx="2" fill="#f0dfbe" stroke="none" stroke-width="1.3" />
+<rect x="16" y="506" width="2" height="4" rx="2" fill="#ba7a2d" stroke="none" stroke-width="1.3" class="time-bar" data-span="103"/>
+<rect x="140" y="423" width="110" height="99" rx="9" fill="#f2f8fc" stroke="#b5d3e7" stroke-width="1.3" />
+<text x="195" y="452" font-size="14.1" font-weight="610" fill="#216796" text-anchor="middle" >Weather <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">W</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<text x="195" y="479" font-size="14" font-weight="490" fill="#216796" text-anchor="middle" >By plot</text>
+<text x="195" y="500" font-size="14" font-weight="490" fill="#216796" text-anchor="middle" >location</text>
+<rect x="258" y="423" width="131" height="99" rx="9" fill="#f7f9fa" stroke="#cbd8de" stroke-width="1.3" />
+<text x="323.5" y="449" font-size="15.5" font-weight="620" fill="#516373" text-anchor="middle" >Agent</text>
+<text x="323.5" y="474" font-size="13.5" font-weight="510" fill="#516373" text-anchor="middle" >Read-only clock</text>
+<text x="323.5" y="500" font-size="12.8" font-weight="480" fill="#516373" text-anchor="middle" >Commands <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">U</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> = ∅</text>
+<path d="M66 523V544" fill="none" stroke="#ba7a2d" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(66 550) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#ba7a2d"/>
+<path d="M195 523V544" fill="none" stroke="#5089b0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(195 550) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#5089b0"/>
+<path d="M317 523V544" fill="none" stroke="#748c99" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path transform="translate(317 550) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#748c99"/>
+</g>
+<g id="en-narrow-update">
+<a href="#scene-transition" aria-label="Joint transition and ontology interface" class="figlink">
+<rect x="3" y="552" width="386" height="83" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<rect x="3" y="552" width="386" height="83" rx="9" fill="#105747" stroke="#105747" stroke-width="1.3" />
+<text x="196" y="580" font-size="14.8" font-weight="560" fill="white" text-anchor="middle" >Run <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">f</tspan> and <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-style="italic">h</tspan> without waiting for the agent</text>
+<text x="196" y="612" font-size="19" font-weight="400" fill="white" text-anchor="middle" font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" >(<tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan>, <tspan font-style="italic">Y</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, <tspan font-style="italic">Z</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>) = <tspan font-style="italic">F</tspan><tspan font-size="68%" dy="0.31em">Σ</tspan><tspan dy="-0.211em">(</tspan><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, ∅, <tspan font-style="italic">W</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>; <tspan font-style="italic">t</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan>, Δ<tspan font-style="italic">t</tspan>)</text>
+</a>
+<path d="M81 662V644" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(81 637) rotate(-90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<path d="M233 636V655" fill="none" stroke="#82959e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(233 661) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#82959e"/>
+<path d="M326 636V697" fill="none" stroke="#82959e" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(326 703) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#82959e"/>
+<path d="M369 636V739" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(369 745) rotate(90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+</g>
+<g id="en-narrow-current">
+<rect x="3" y="663" width="153" height="121" rx="10" fill="#ffffff" stroke="#92bfad" stroke-width="1.3" />
+<a href="#scene-model" aria-label="Scenario state and relationships" class="figlink">
+<rect x="4" y="664" width="151" height="119" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<text x="79.5" y="713" font-size="17" font-weight="610" fill="#16372e" text-anchor="middle" >State <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<text x="79.5" y="745" font-size="13.6" font-weight="490" fill="#08644f" text-anchor="middle" >States and links</text>
+</a>
+</g>
+<g id="en-narrow-commit">
+<rect x="168" y="663" width="138" height="34" rx="7" fill="#f7f9fa" stroke="#d4dde2" stroke-width="1.3" />
+<text x="237" y="685" font-size="13.3" font-weight="520" fill="#516373" text-anchor="middle" >Visible part of <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">Y</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+<rect x="168" y="747" width="221" height="37" rx="8" fill="#eaf6f0" stroke="#92bfad" stroke-width="1.3" />
+<text x="278.5" y="771" font-size="15" font-weight="610" fill="#08644f" text-anchor="middle" >Next state <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</g>
+<g id="en-narrow-cost">
+<a href="#operating-cost" aria-label="Operating costs for this step" class="figlink">
+<rect x="168" y="705" width="180" height="34" rx="5" fill="transparent" stroke="none" stroke-width="1.3" class="hit"/>
+<rect x="168" y="705" width="180" height="34" rx="7" fill="#f7f9fa" stroke="#d4dde2" stroke-width="1.3" />
+<text x="258" y="727" font-size="14" font-weight="510" fill="#516373" text-anchor="middle" >Usage <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">Z</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> → Cost <tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">ΔC</tspan><tspan font-size="70%" dy="0.31em" data-offset="0">0</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan></text>
+</a>
+</g>
+<g id="en-narrow-feedback">
+<path d="M367 785V812Q367 827 352 827H40Q25 827 25 812V792" fill="none" stroke="#398773" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+<path transform="translate(25 786) rotate(-90)" d="M0 0L-10 -4.3L-10 4.3Z" fill="#398773"/>
+<rect x="66" y="811" width="260" height="30" rx="0" fill="white" stroke="none" stroke-width="1.3" />
+<text x="196" y="832" font-size="15" font-weight="520" fill="#08644f" text-anchor="middle" ><tspan font-family="'Times New Roman','STIX Two Text','Cambria Math',serif" font-size="110%"><tspan font-style="italic">S</tspan><tspan font-size="70%" dy="0.31em" data-offset="1">1</tspan><tspan dy="-0.217em">&#8203;</tspan></tspan> starts the next step</text>
+</g>
+</g>
 </svg><figcaption class="scene-controls">
  <div class="demo-time"><span class="live-indicator" aria-hidden="true"></span><b>时钟演示</b><output id="elapsed" role="timer" aria-live="off">已过 0 天 00 时</output><span class="rate-note" id="rateNote">8 秒 / 模拟日</span></div>
  <div class="speeds" role="group" aria-label="场景端演示流速，智能体无权操作"><span>场景端调速</span><div class="rates"><button type="button" aria-pressed="false" data-speed="0.5" aria-label="0.5 倍流速">0.5×</button><button type="button" aria-pressed="true" data-speed="1" aria-label="1 倍流速">1×</button><button type="button" aria-pressed="false" data-speed="2" aria-label="2 倍流速">2×</button><button type="button" aria-pressed="false" data-speed="4" aria-label="4 倍流速">4×</button></div></div>
@@ -729,7 +1221,463 @@ body:has(#instance-list[open]){overflow:hidden}
 </div></div>
 <section id="inst-harbin"><p><strong>2016-05-05 · 播种前</strong>　seeds-1 是黑农 58 的种子库存。播种后，plot-1 上才会有独立的作物群体实例。</p><table class="registry"><thead><tr><th>本体库规格</th><th>实例 ID</th><th>初始状态与关系</th></tr></thead><tbody><tr data-id="plot-1"><td><a href="#ontology/farm">农田<span aria-hidden="true"> ↗</span></a><code>farm.plot.parallel</code></td><td><code>plot-1</code></td><td>64 垄 · 根区体积含水率 30%</td></tr><tr data-id="tractor-1"><td><a href="#ontology/equipment/tractor">拖拉机<span aria-hidden="true"> ↗</span></a><code>equipment.tractor.standard</code></td><td><code>tractor-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="combine-1"><td><a href="#ontology/equipment/combine">联合收割机<span aria-hidden="true"> ↗</span></a><code>equipment.combine.standard</code></td><td><code>combine-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="multispectral_drone-1"><td><a href="#ontology/equipment/uav">多光谱无人机<span aria-hidden="true"> ↗</span></a><code>equipment.uav.fixed_multispectral</code></td><td><code>multispectral_drone-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="thermal_drone-1"><td><a href="#ontology/equipment/uav">热成像无人机<span aria-hidden="true"> ↗</span></a><code>equipment.uav.fixed_thermal</code></td><td><code>thermal_drone-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="ground_robot-1"><td><a href="#ontology/equipment/ground_robot">地面巡检机器人<span aria-hidden="true"> ↗</span></a><code>equipment.robot.inspection</code></td><td><code>ground_robot-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="crop_sensor-1"><td><a href="#ontology/infrastructure/sensors">作物与土壤传感器<span aria-hidden="true"> ↗</span></a><code>infrastructure.sensor.crop_soil</code></td><td><code>crop_sensor-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="spatial_irrigation-1"><td><a href="#ontology/infrastructure/irrigation">按垄灌溉系统<span aria-hidden="true"> ↗</span></a><code>infrastructure.irrigation.ridge</code></td><td><code>spatial_irrigation-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="grain_facility-1"><td><a href="#ontology/infrastructure">粮食干燥与仓储设施<span aria-hidden="true"> ↗</span></a><code>infrastructure.grain.legacy</code></td><td><code>grain_facility-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="charging_station-1"><td><a href="#ontology/infrastructure/charging_station">充电站<span aria-hidden="true"> ↗</span></a><code>infrastructure.charger.standard</code></td><td><code>charging_station-1</code></td><td>目标地块 plot-1</td></tr><tr data-id="seeds-1"><td><a href="#ontology/material">黑农 58 种子<span aria-hidden="true"> ↗</span></a><code>material.seed.hn58</code></td><td><code>seeds-1</code></td><td>100 万粒</td></tr><tr data-id="fuel-1"><td><a href="#ontology/material">燃油<span aria-hidden="true"> ↗</span></a><code>material.fuel</code></td><td><code>fuel-1</code></td><td>190 L</td></tr></tbody></table></section>
 <section id="inst-same" hidden><p>同一规格创建了两台无人机，各自保存电量。两台均停在机库 H1，只有 U1 挂载了相机 M1。</p><table class="registry"><thead><tr><th>本体库规格</th><th>实例 ID</th><th>初始状态与关系</th></tr></thead><tbody><tr data-id="U1"><td><a href="#ontology/equipment/uav">A 型无人机<span aria-hidden="true"> ↗</span></a><code>equipment.uav.A</code></td><td><code>U1</code></td><td>电量 80% · 位于 H1 · 已挂载 M1</td></tr><tr data-id="U2"><td><a href="#ontology/equipment/uav">A 型无人机<span aria-hidden="true"> ↗</span></a><code>equipment.uav.A</code></td><td><code>U2</code></td><td>电量 45% · 位于 H1 · 未挂载</td></tr><tr data-id="M1"><td><a href="#ontology/equipment/uav/multispectral">多光谱相机<span aria-hidden="true"> ↗</span></a><code>equipment.camera.MS</code></td><td><code>M1</code></td><td>挂载于 U1</td></tr><tr data-id="H1"><td><a href="#ontology/infrastructure">机库<span aria-hidden="true"> ↗</span></a><code>infrastructure.hangar</code></td><td><code>H1</code></td><td>停放 U1 · 停放 U2</td></tr></tbody></table></section>
-</dialog><script>const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s))
+</dialog><script>const words={
+ "FAIRY · 场景组成": "FAIRY · Scenario structure",
+ "切换目录": "Toggle navigation",
+ "符号表": "Notation",
+ "复制链接": "Copy link",
+ "搜索目录": "Search topics",
+ "场景组成与演进": "Scenario overview",
+ "场景级定义": "Scenario definition",
+ "联合状态转移": "Joint state transition",
+ "运营成本": "Operating costs",
+ "天气": "Weather",
+ "本体库": "Ontology library",
+ "展开或收起本体库": "Toggle ontology library",
+ "展开或收起作物": "Toggle crops",
+ "展开或收起玉米": "Toggle maize",
+ "展开或收起装备": "Toggle equipment",
+ "展开或收起无人机": "Toggle drones",
+ "展开或收起设施": "Toggle facilities",
+ "材料": "Materials",
+ "展开或收起材料与消耗品": "Toggle materials and supplies",
+ "收起目录": "Close navigation",
+ "下载当前时刻的可编辑矢量图": "Download an editable snapshot of the diagram",
+ "下载 SVG": "Download SVG",
+ "场景组成与时钟推进图": "Scenario structure and clock-driven updates",
+ "时钟演示": "Clock demo",
+ "已过 0 天 00 时": "0 d 00 h",
+ "8 秒 / 模拟日": "8 s / sim day",
+ "场景端演示流速，智能体无权操作": "Only the scenario operator can adjust the clock rate",
+ "场景端调速": "Clock rate",
+ "0.5 倍流速": "0.5× speed",
+ "1 倍流速": "1× speed",
+ "2 倍流速": "2× speed",
+ "4 倍流速": "4× speed",
+ "本体接口": "Ontology interface",
+ "本体定义单个实例如何变化。场景从本体库选取规格，创建实例，连接它们的输入与输出。": "An ontology defines how an instance changes. A scenario selects specifications from the library, creates instances and connects their inputs and outputs.",
+ "场景配置": "Configuration",
+ "场景状态": "Scenario state",
+ "实例与本体": "Instance type",
+ "@ 是从本体库 @ 选出的类型与规格。@ 是初态，@ 是独立的天气序列，@ 是固定步长，@ 是交互规则，@ 是费率与单价。": "@ contains the types and specifications selected from the ontology library @. The scenario defines an initial state @, an independent weather series @, a fixed step size @, interaction rules @ and prices and rates @.",
+ "@ 包含当前农场和在田作物的实例 ID，@ 记录种植、挂载、服务等关系。实例 @ 引用类型 @ 和规格 @，独立保存状态 @。": "@ lists the IDs of farm entities and standing crop cohorts. @ records relationships such as where a crop grows, which drone carries a camera and which plots a facility serves. Each instance @ references a type @ and a specification @ and maintains its own state @.",
+ "播种前，黑农 58 是已选品种，种子是库存。播种后，种子库存减少，场景新增作物群体实例，并建立它与地块的种植关系。": "Before sowing, the selected cultivar is Heinong 58 and the seeds are in stock. Sowing reduces seed inventory, creates a crop cohort and links it to its plot.",
+ "查看初始实例": "View initial instances",
+ "逐日天气": "Daily weather",
+ "外部时钟": "External clock",
+ "场景联合转移": "Scenario update",
+ "实例状态": "Instance state",
+ "实例输出": "Instance output",
+ "外部时钟独立推进。@ 是现实时间，@ 是场景时间，@。仅场景运行方可调节流速 @。智能体可提交农事指令，对时间只有读取权限。即使本步指令集 @，场景也按时更新。": "The external clock advances independently. Real time is @ and scenario time is @, with @. Only the scenario operator can change the rate @. Agents can issue farm commands and read the clock. The scenario updates on schedule even when @.",
+ "本体用 @ 判断指令是否可执行。场景依据 @ 协调共享资源，为每个实例分配指令 @，无有效指令时取 @。场景按 @ 连接实例，结合本步天气 @、相关实例在 @ 时的状态与实际交付量，确定 @。": "Each ontology uses @ to check whether a command can run. The scenario applies @ to coordinate shared resources and assign each instance a command @, using @ when none is valid. The links in @, weather @, related states at @ and actual deliveries determine the environmental input @.",
+ "@ 按 @ 联合求解各实例的 @ 与 @，在 @ 同步提交状态和关系变化。@ 汇集本步输出，智能体只观察其中可见的部分。@ 记录实际交付量、消耗量和运行时长等计量结果。": "@ applies @ to solve the state and output functions @ and @ jointly across instances. At @, all state and relationship changes take effect together. @ collects the outputs for this step. Agents see only the portion available to them. @ records deliveries, consumption and operating time.",
+ "假设灌溉效率为 @，设施取水 @。场景按取水量计费，农田的实际灌溉输入为 @。": "At @ irrigation efficiency, the system withdraws @. The scenario charges for this full withdrawal. The field receives @.",
+ "灌溉设施": "Irrigation system",
+ "资源交付、实例增减与日界结算": "Resource transfers, instance changes and daily updates",
+ "接收方输入": "Received quantity",
+ "实例增减": "Instance changes",
+ "@ 表示 @ 可向 @ 交付资源 @。@ 中的实际交付量 @ 来自供方输出 @，只计入接收方环境输入 @ 一次。同一步的交付须同时满足库存、容量和占用约束。": "The relation @ allows @ to supply @ with resource @. In @, the quantity delivered @ comes from the supplier’s output @ and enters the recipient’s environmental input @ exactly once. Deliveries must respect stock levels, capacity and availability.",
+ "@ 为本步退出的实例，@ 为新建实例。场景移除失效关系，按所选规格初始化新实例，下一步起参与转移。": "@ lists instances that leave the scenario and @ lists new ones. The scenario removes obsolete links and initializes new instances from their specifications. New instances participate from the next step.",
+ "天气按地块位置和日期读取。日模型在日内累积实际交付量，跨过每个当地日界时结算一次。智能体的观察、推理和指令返回均不会触发或暂停时钟。": "The scenario reads weather by plot location and date. Daily models accumulate deliveries and update once at each local midnight. Observations, reasoning and command responses cannot advance or pause the clock.",
+ "材料、设施与装备按实例记录用量和时长。场景按 @ 对 @ 计费，累计成本 @ 与物理状态 @ 分开记录。": "The scenario tracks usage and time for each material batch, facility and machine. It applies prices and rates @ to measured quantities @ and records cumulative cost @ separately from physical state @.",
+ "计费实例": "Billable instances",
+ "本步成本": "Step cost",
+ "累计成本": "Cumulative cost",
+ "@ 分别为本步涉及的材料批次、设施和装备实例。@ 按所属类别的公式计算。每笔费用只归属一个实例，燃油若按材料计费，拖拉机机时费就剔除燃油费。": "@ are the material batches, facilities and equipment involved in this step, respectively. Each instance’s cost @ follows its category’s formula. Each charge belongs to one instance. If fuel is charged to a batch, the tractor’s hourly rate excludes fuel.",
+ "计费采用场景时间。即使没有新指令，基础费和持续运行的费用仍然累积。同一作业轨迹的成本不随时钟流速变化。": "Costs accrue in scenario time. Base charges and ongoing operations continue without new commands. Changing the clock rate leaves costs unchanged for the same sequence and duration of operations.",
+ "材料计费": "Material costs",
+ "设施计费": "Facility costs",
+ "装备计费": "Equipment costs",
+ "计时与计费约束": "Billing time and cost allocation",
+ "费用归属": "Cost allocation",
+ "运行时长": "Operating time",
+ "计费时长": "Billable time",
+ "区间可加性": "Additivity",
+ "@ 为本步费用项集合，@ 为每一项指定唯一的计费实例。运行指示函数在实例 @ 运行时为 @，其余时刻为 @。": "@ is the set of charges for this step. @ assigns each charge to exactly one instance. For instance @, the indicator equals @ while running and @ otherwise.",
+ "@ 含闲置时间，@ 按实际运行时段的并集计时。若两个工位同时工作一小时，设施运行时长为一小时，工位使用量为两个工位小时。": "@ includes idle time. @ measures the union of operating intervals. Two charging ports in use for the same hour count as one hour of station operation and two port-hours of use.",
+ "@ 表示同一轨迹在场景时段 @ 内的费用。费率与单价非负，币种统一，未启用项取零。购置费不计入运营成本。": "@ is the cost over the interval @ on the same trajectory. All prices and rates are nonnegative and use one currency. Disabled charges are zero. Operating costs exclude purchase costs.",
+ "场景": "Scenario",
+ "通过 PCSE 接入历史再分析数据，得到农田或农场所在地区的逐日历史天气序列。": "PCSE supplies a daily series of historical reanalysis weather data for the field or farm location.",
+ "输入": "Input",
+ "农田或农场的经纬度、当地时区、起止日期": "Latitude and longitude, local time zone, start date and end date",
+ "输出": "Output",
+ "逐日天气时间序列，包含最高和最低气温、降水量、太阳辐射、风速、水汽压和参考蒸散量": "Daily maximum and minimum air temperature, precipitation, solar radiation, wind speed, vapor pressure and reference evapotranspiration",
+ "用途": "Purpose",
+ "驱动土壤过程与作物生长": "Drive soil processes and crop growth",
+ "逐日天气序列": "Daily weather series",
+ "@ 表示位置 @ 所在地区在当地日期 @ 的天气。": "@ gives the weather at location @ on local date @.",
+ "每类本体 @ 定义一套可复用的状态与交互规则。场景中的同款实例共享规格 @ 和规则，各自维护状态 @。": "Each ontology type @ defines reusable states and interaction rules. Instances of the same model share a specification @ and rules, but each maintains its own state @.",
+ "单个实例的状态转移": "State transition for one instance",
+ "状态转移": "State transition",
+ "对实例 @，场景提供指令 @ 和环境输入 @。本体规则 @ 更新实例状态，@ 给出本步输出。场景将二者分别汇入 @ 和 @，其中 @。": "For instance @, the scenario supplies a command @ and environmental input @. The ontology function @ updates the instance state and @ produces its output. The scenario incorporates them into @ and @, respectively, where @.",
+ "静态属性": "Properties",
+ "由实例选用的规格确定，在推进过程中保持不变": "The selected specification fixes these properties for the duration of the simulation",
+ "状态集合": "State space",
+ "给定本体类型 @ 和规格 @，实例在时刻 @ 的状态为 @": "For ontology type @ and specification @, the state at time @ satisfies @",
+ "指令输入": "Commands",
+ "仅接收农事指令 @，未收到有效指令时取 @": "Farm command @, or @ when no valid command is available",
+ "环境输入": "Environment",
+ "环境输入 @ 包括天气、其他实例的起始状态及本步实际交付量": "Environmental input @ includes weather, the initial states of related instances and quantities delivered during this step",
+ "本步的观测结果、交付量或作业回执": "Observations, deliveries or task reports for this step",
+ "函数签名与符号约定": "Function signatures and notation",
+ "本体": "Ontology",
+ "@，@ 表示固定规格 @ 后的转移函数。@ 为时刻集合，模型步长 @ 由场景配置给定。": "With @, the function @ describes the transition for a fixed specification @. The set of time points is @. The scenario sets the step size @.",
+ "@。@ 判断指令能否执行。拒绝的指令不生效。迟到的指令只参与后续更新，不回写过去的状态。": "@. The function @ checks whether a command can run. Rejected commands have no effect. Late commands apply only to future updates and cannot change past states.",
+ "装备、设施和人的状态分量暂作示例，只约定函数接口。@ 的各分量按表中顺序排列。@ 允许空值，@ 表示有限序列。@ 包含任务及其进度。": "State components for equipment, facilities and people are illustrative. Only the function interfaces are fixed. Components of @ follow the order in the table. @ allows a null value and @ denotes finite sequences. @ includes a task and its progress.",
+ "转移函数": "Transition",
+ "函数接口": "Function interface",
+ "场景汇总": "Scenario total",
+ "装备实例": "Equipment unit",
+ "@ 为每小时基础费率，@ 为装备在本步内的计费时长（含闲置）。@ 为每运行小时的附加费率，@ 为实际机时。@ 中各项按单价 @ 乘以实际用量 @ 计费。": "The base hourly rate @ applies to billable time @, including idle time. The hourly surcharge @ applies to actual machine hours @. For each item in @, multiply the unit price @ by the quantity used @.",
+ "同型号拖拉机分别累计机时。若燃油已按材料消耗计费，机时单价须扣除燃油成本。": "Tractors of the same model accrue hours independently. Exclude fuel from the hourly rate if a material batch already accounts for it.",
+ "设施实例": "Facility",
+ "@ 为每小时基础费率，@ 为设施在本步内的计费时长（含闲置）。@ 为每运行小时的附加费率，@ 为实际运行时长。@ 中各项按单价 @ 乘以实际用量 @ 计费。": "The base hourly rate @ applies to billable time @, including idle time. The hourly surcharge @ applies to actual operating time @. For each item in @, multiply the unit price @ by the quantity used @.",
+ "例如，灌溉设施可按实际取水量和购电量计费。若水价已包含泵站电费，就只计水费。": "An irrigation system can incur charges for water withdrawn and electricity purchased. Charge only for water if its price already includes pumping electricity.",
+ "库存平衡": "Stock balance",
+ "材料批次": "Material batch",
+ "@ 为批次单位成本，@ 为本步在位置 @ 的实际消耗量。入库、领用、归还和场内转移均不计消耗。": "The unit cost of the batch is @. The quantity @ measures actual consumption at location @ during this step. Receipts, issues, returns and transfers within the farm do not count as consumption.",
+ "肥料按实际施用的产品质量计费，氮、磷、钾投入量不再单独计费。": "Charge for the mass of fertilizer product applied. Its nitrogen, phosphorus and potassium content incurs no separate charge.",
+ "关闭": "Close",
+ "@ 为场景状态，@ 为实例集合，@ 为实例间的关系。@ 依据交互规则 @ 联合更新实例。": "@ is the scenario state, @ the set of instances and @ their relationships. @ updates the instances jointly under the interaction rules @.",
+ "@ 为指令集，@ 为本步天气，@ 为实例输出集合，@ 为实际计量结果。场景按 @ 中的单价与费率累计成本 @。": "@ is the command set, @ the weather for this step, @ the instance outputs and @ the measured quantities. The scenario applies prices and rates from @ to calculate cumulative cost @.",
+ "规格与参数集合": "Set of specifications and parameters",
+ "当前本体在给定规格下的可行状态集合": "Feasible states for the selected specification",
+ "指令及参数集合": "Commands and their parameters",
+ "环境输入集合": "Set of environmental inputs",
+ "输出集合": "Set of outputs",
+ "@ 为当前状态，@ 为下一状态。@ 更新状态，@ 给出输出。": "@ is the current state and @ the next state. @ updates the state and @ returns the output.",
+ "场景实例": "Scenario instances",
+ "关闭实例清单": "Close instance list",
+ "选择示例": "Select an example",
+ "哈尔滨大豆田 · 12 个": "Harbin · 12 instances",
+ "同型号无人机示例": "Two drones, one model",
+ "2016-05-05 · 播种前": "2016-05-05 · Before sowing",
+ "seeds-1 是黑农 58 的种子库存。播种后，plot-1 上才会有独立的作物群体实例。": "seeds-1 holds the Heinong 58 seed stock. A separate crop cohort appears on plot-1 after sowing.",
+ "本体库规格": "Library specification",
+ "实例 ID": "Instance ID",
+ "初始状态与关系": "Initial state and relationships",
+ "64 垄 · 根区体积含水率 30%": "64 ridges · 30% volumetric water content in the root zone",
+ "目标地块 plot-1": "Target plot-1",
+ "多光谱无人机": "Multispectral drone",
+ "热成像无人机": "Thermal imaging drone",
+ "地面巡检机器人": "Ground inspection robot",
+ "作物与土壤传感器": "Crop and soil sensor",
+ "按垄灌溉系统": "Ridge irrigation system",
+ "粮食干燥与仓储设施": "Grain drying and storage facility",
+ "黑农 58 种子": "Heinong 58 seeds",
+ "100 万粒": "1,000,000 seeds",
+ "燃油": "Fuel",
+ "同一规格创建了两台无人机，各自保存电量。两台均停在机库 H1，只有 U1 挂载了相机 M1。": "Both drones use the same specification and track their own battery levels. Both are in hangar H1. Only U1 carries camera M1.",
+ "A 型无人机": "Model A drone",
+ "电量 80% · 位于 H1 · 已挂载 M1": "80% battery · In H1 · M1 mounted",
+ "电量 45% · 位于 H1 · 未挂载": "45% battery · In H1 · No payload",
+ "挂载于 U1": "Mounted on U1",
+ "机库": "Hangar",
+ "停放 U1 · 停放 U2": "Houses U1 and U2",
+ "作物": "Crops",
+ "作物生长由 DSSAT、WOFOST 等引擎模拟。场景按作物和品种选用对应的引擎配置。": "Crop growth engines such as DSSAT and WOFOST simulate development. The scenario selects an engine configuration for each crop and cultivar.",
+ "作物 @、品种 @、生长引擎 @、参数集 @": "Crop @, cultivar @, growth engine @, parameter set @",
+ "叶面积指数、生物量、其余引擎状态（取值于 @）": "Leaf area index, biomass and other engine states in @",
+ "田间管理、收获": "Manage crops, harvest",
+ "当日天气、土壤水分与养分供给": "Daily weather, soil water and nutrient supply",
+ "实际吸水量、收获干重": "Actual water uptake, dry mass at harvest",
+ "无管理指令时，生长引擎仍按天气与土壤条件推进。": "The engine continues to simulate growth from weather and soil conditions even without management commands.",
+ "玉米": "Maize",
+ "品种 A 和品种 B 可以共用同一个玉米生长引擎，分别加载各自的品种参数。": "Cultivars A and B can use the same maize growth engine with separate parameter sets.",
+ "生长引擎 @、品种 @、播种日期、密度、行距": "Growth engine @, cultivar @, sowing date, density, row spacing",
+ "叶面积、籽粒干重、其余引擎状态（取值于 @）": "Leaf area, grain dry mass and other engine states in @",
+ "水肥管理、收获": "Manage water and nutrients, harvest",
+ "天气、土壤水分、养分供给": "Weather, soil water, nutrient supply",
+ "吸水量、收获籽粒干重": "Water uptake, dry mass of harvested grain",
+ "同一品种分批播种时，各批次分别更新。": "The model updates each sowing cohort separately, even for the same cultivar.",
+ "品种 A": "Cultivar A",
+ "玉米品种 A 的配置示例，具体参数待定。": "Example configuration for maize cultivar A. Parameter values are still open.",
+ "生长引擎 @、品种 A、参数集 @": "Growth engine @, cultivar A, parameter set @",
+ "使用品种 A 的参数，状态由各批次独立保存。": "Each cohort uses the parameters for cultivar A and maintains its own state.",
+ "品种 B": "Cultivar B",
+ "玉米品种 B 的配置示例，具体参数待定。": "Example configuration for maize cultivar B. Parameter values are still open.",
+ "生长引擎 @、品种 B、参数集 @": "Growth engine @, cultivar B, parameter set @",
+ "使用品种 B 的参数，状态由各批次独立保存。": "Each cohort uses the parameters for cultivar B and maintains its own state.",
+ "水稻": "Rice",
+ "以移栽稻为例，每次移栽建立一批作物。": "In this example, each transplanting event establishes a separate rice cohort.",
+ "生长引擎 @、品种 @、移栽日期、秧龄、密度": "Growth engine @, cultivar @, transplanting date, seedling age, planting density",
+ "叶面积、稻谷干重、其余引擎状态（取值于 @）": "Leaf area, paddy dry mass and other engine states in @",
+ "水分管理、收获": "Manage water, harvest",
+ "天气、田面水深、土壤供给": "Weather, standing water depth, soil supply",
+ "吸水量、收获稻谷干重": "Water uptake, dry mass of harvested paddy",
+ "按移栽时间和田面水深更新本批次的生长状态。": "The engine updates the cohort using the transplanting date and standing water depth.",
+ "大豆": "Soybean",
+ "每批大豆独立记录干物质积累。": "Each soybean cohort tracks its own dry matter accumulation.",
+ "生长引擎 @、品种 @、播期、密度、播深": "Growth engine @, cultivar @, sowing date, density, sowing depth",
+ "补水、植保处理、收获": "Irrigate, apply crop protection treatments, harvest",
+ "天气、土壤供给、实际处理效果": "Weather, soil supply, observed treatment effects",
+ "补种产生新批次，原批次从当前状态继续生长。": "Resowing creates a new cohort. The original cohort continues growing from its current state.",
+ "农田": "Field",
+ "农田的位置决定取用哪里的历史天气，边界与土壤条件决定作业和生长范围。": "The field’s location determines which historical weather series to use. Boundaries and soil conditions constrain field operations and crop growth.",
+ "经纬度、高程、边界、长宽与面积、分区、土层厚度、持水量": "Coordinates, elevation, boundary, dimensions, area, zones, soil layer thickness, water holding capacity",
+ "每个分区的土壤含水率与有效氮、磷、钾含量": "Soil water content and available nitrogen, phosphorus and potassium in each zone",
+ "灌溉、排水、施肥": "Irrigate, drain, fertilize",
+ "天气、实际灌排量、养分投入量、作物吸收量": "Weather, actual irrigation and drainage, nutrient inputs, crop uptake",
+ "分区墒情、可用养分": "Soil moisture and available nutrients by zone",
+ "@ 为农田分区集合，@ 为分区 @ 的饱和含水率。无灌溉时，降雨和蒸散也会改变墒情。": "@ is the set of field zones. @ is the saturated water content of zone @. Rain and evapotranspiration change soil moisture even without irrigation.",
+ "装备": "Equipment",
+ "装备库为每个型号保存一份规格。场景按需创建多台设备，每台有独立编号和状态。": "The library stores one specification per model. The scenario can create several units with distinct IDs and states.",
+ "型号、额定容量、接口、基础能力": "Model, rated capacity, interfaces, core capabilities",
+ "由装备类型 @ 确定，例如位置、能源、挂载与任务进度": "Equipment type @ determines the state, which can include position, energy, attachments and task progress",
+ "移动、换挂、作业、补给": "Move, change attachments, operate, resupply",
+ "目标区域、通行条件、可用机具与人员": "Target area, access conditions, available implements and personnel",
+ "实际作业范围、能耗、作业结果": "Actual area covered, energy use, task results",
+ "每台装备按自身类型更新一次。同型号的不同设备各自保存状态。": "Each unit updates once per step according to its type. Units of the same model maintain separate states.",
+ "联合收割机": "Combine harvester",
+ "主机和割台共同决定可收获的作物。": "The combination of machine and header determines which crops the combine can harvest.",
+ "兼容割台、作业幅宽、粮箱容量": "Compatible headers, working width, grain tank capacity",
+ "位置、割台高度、粮箱载量、剩余燃油、当前任务": "Position, header height, grain load, remaining fuel, current task",
+ "调整割台、收割、卸粮": "Adjust header, harvest, unload grain",
+ "作物成熟度、通行条件、接粮能力": "Crop maturity, field access, receiving capacity",
+ "实收粮食批次、损失量、已收区域": "Harvested grain batch, losses, harvested area",
+ "作业期间持续更新任务进度。粮箱载量随收割增加，随卸粮减少。": "Task progress updates throughout the operation. Harvesting fills the tank and unloading reduces its contents.",
+ "无人机": "Drone",
+ "同一平台可更换负载，同一件可拆卸负载不能同时挂到两台平台上。": "A drone can switch payloads. A detachable payload can be mounted on only one drone at a time.",
+ "型号、载荷上限、挂载接口、电池容量": "Model, payload limit, mounting interface, battery capacity",
+ "位置、电量、当前负载、当前任务": "Position, battery charge, mounted payload, current task",
+ "挂载、卸载、飞行、返航、充电": "Mount, detach, fly, return, charge",
+ "飞行范围、风况、负载及作业时长": "Flight area, wind conditions, payload and operating time",
+ "覆盖区域、能耗、负载作业结果": "Area covered, energy use, payload results",
+ "飞行中即使没有新指令，任务进度和电量仍会变化。负载与平台的挂载记录保持一致。": "During flight, task progress and charge continue to change without new commands. Drone and payload records must agree on the mounting relationship.",
+ "可见光相机": "RGB camera",
+ "可见光负载提供图像采集能力。": "A visible-light camera captures RGB images.",
+ "分辨率、视场角、挂载接口": "Resolution, field of view, mounting interface",
+ "挂载平台、采集任务及进度": "Host platform, acquisition task and progress",
+ "拍摄": "Capture images",
+ "挂载变更、平台位置、航线、光照": "Mount changes, platform position, flight path, lighting",
+ "带时间与位置的可见光影像": "Time-stamped, georeferenced RGB images",
+ "采集结束后释放相机，影像作为本次输出。": "The camera becomes available when acquisition ends. Captured images form the output.",
+ "多光谱相机": "Multispectral camera",
+ "同一套相机可在兼容平台之间换装。": "One camera can move between compatible platforms.",
+ "波段、分辨率、挂载接口": "Spectral bands, resolution, mounting interface",
+ "多波段采集": "Capture multiple bands",
+ "挂载变更、平台位置、航线、光照与标定信息": "Mount changes, platform position, flight path, lighting, calibration data",
+ "带位置的多波段影像": "Georeferenced multispectral images",
+ "换装时更新关联平台，相机的实例编号保持不变。": "Changing platforms updates the mounting relationship. The camera retains its instance ID.",
+ "施肥与喷药负载": "Application payload",
+ "施用装置向目标区交付指定物料。": "The applicator delivers fertilizer or pesticide to a target area.",
+ "适用物料、容量、流量范围": "Compatible materials, capacity, flow range",
+ "挂载平台、物料类型、余量、施用任务": "Host platform, material type, remaining amount, application task",
+ "装填、分区施用": "Load, apply by zone",
+ "挂载变更、实际装填量、目标面积、请求剂量、作业条件": "Mount changes, amount loaded, target area, requested rate, operating conditions",
+ "实际施用量、覆盖区域、余量": "Amount applied, area covered, remaining amount",
+ "装填和施用按实际交付量结算，负载余量与对应材料批次同步。": "Loading and application use actual delivered quantities. The remaining payload stays consistent with its material batch.",
+ "地面机器人": "Ground robot",
+ "以近地巡检为例，按指定范围复查苗情或墒情。": "A ground robot can revisit selected areas to inspect seedlings or soil moisture.",
+ "通过能力、传感器、能源容量": "Terrain capability, sensors, energy capacity",
+ "位置、电量、巡检任务及进度": "Position, battery charge, inspection task and progress",
+ "移动、巡检、充电": "Move, inspect, charge",
+ "目标区域、地面通行条件、采样对象": "Target area, terrain conditions, sampling target",
+ "带采样位置和时刻的读数": "Readings with sampling locations and times",
+ "作业中按实际行程更新位置、剩余电量和巡检进度。": "Actual travel determines changes in position, remaining charge and inspection progress.",
+ "拖拉机": "Tractor",
+ "拖拉机提供动力，挂接机具决定作业类型。": "The tractor supplies power. The attached implement determines the operation.",
+ "功率、牵引上限、挂接接口": "Power, towing limit, hitch interface",
+ "位置、燃油、挂接机具、当前任务": "Position, fuel, attached implement, current task",
+ "换挂、整地、播种、牵引": "Change implements, prepare soil, sow, tow",
+ "地面条件、机具、机手、物资": "Ground conditions, implement, operator, supplies",
+ "完成面积、耗油量、实际用料": "Area completed, fuel consumed, materials used",
+ "换挂时更新机具关联，作业期间记录实际用时与耗油量。": "Changing implements updates the attachment record. Each operation records actual time and fuel use.",
+ "拖挂车": "Trailer",
+ "拖挂车独立持有货物，移动时需要牵引。": "A trailer tracks its own cargo and needs a towing vehicle to move.",
+ "载重、容积、牵引接口": "Load limit, volume, hitch interface",
+ "位置、牵引车辆、所载批次及数量": "Position, towing vehicle, batches and quantities on board",
+ "装载、运输、卸载": "Load, transport, unload",
+ "牵引车辆、来源批次、目的地余量": "Towing vehicle, source batches, available capacity at destination",
+ "批次位置、实际载重、可用容量": "Batch locations, actual load, available capacity",
+ "牵引时位置随车辆变化。装卸改变所载批次与数量。": "The trailer follows its towing vehicle. Loading and unloading change the batches and quantities on board.",
+ "人": "People",
+ "现场人员或班组是有技能和工时约束的作业参与者。": "Workers and crews perform tasks subject to their skills and available working hours.",
+ "技能、资质、班次、可用工时": "Skills, qualifications, shifts, available hours",
+ "位置、当班已用工时、当前任务及进度": "Position, hours worked this shift, current task and progress",
+ "派工、完工、交班": "Assign work, complete work, hand over a shift",
+ "任务要求、地点、设备、作业时长": "Task requirements, location, equipment, duration",
+ "完成的工作、实际工时、可用状态": "Work completed, hours worked, availability",
+ "只累计本步实际工作的时长。完工后释放当前任务。": "Only actual work during this step counts toward hours worked. Completing the task releases the assignment.",
+ "设施": "Facilities",
+ "设施为指定范围内的地块、设备或物资提供服务。": "Facilities serve plots, equipment or materials within their service area.",
+ "位置、服务范围、容量、处理速率": "Location, service area, capacity, processing rate",
+ "由设施类型 @ 确定，例如工位占用、余量与处理进度": "Facility type @ determines the state, which can include occupied bays, remaining capacity and progress",
+ "启动、停止、请求服务": "Start, stop, request service",
+ "服务对象、需求量、时间与资源上限": "Recipient, demand, time and resource limits",
+ "实际服务量、完成时间、剩余容量": "Service delivered, completion time, remaining capacity",
+ "各设施按类型更新。正在运行的设施可以在没有新指令时继续处理任务。": "Each facility updates according to its type. A running facility can continue a task without new commands.",
+ "充电站": "Charging station",
+ "为接口兼容的设备补充电量。": "The station charges equipment with compatible connectors.",
+ "位置、接口、工位数、功率上限": "Location, connectors, number of ports, power limit",
+ "各工位的接入设备、累计供电量": "Device at each port, cumulative energy delivered",
+ "接入、充电、断开": "Connect, charge, disconnect",
+ "设备可充容量、可用功率、时长": "Remaining battery capacity, available power, duration",
+ "交付电量、工位状态": "Energy delivered, port status",
+ "@ 是工位数。持续充电时，供电量按本步实际交付量累加。": "@ is the number of ports. While charging, the station adds the actual energy delivered during each step to its total.",
+ "传感器": "Sensors",
+ "固定或移动的传感器对声明范围内的变量采样。": "Fixed or mobile sensors sample specified variables within their coverage area.",
+ "变量、单位、采样位置、精度": "Variables, units, sampling locations, accuracy",
+ "最近采样时刻、历史读数序列": "Last sampling time, sequence of past readings",
+ "采样、读取": "Sample, read",
+ "测量对象、采样时刻、发布条件": "Measurement target, sampling time, release conditions",
+ "读数、单位、时间、空间范围": "Readings, units, time, spatial coverage",
+ "到达采样时刻才追加读数。单纯查询已有记录时，状态保持不变。": "A sensor appends a reading only at a sampling time. Reading existing records leaves its state unchanged.",
+ "干燥站": "Grain dryer",
+ "按批次降低粮食含水率。": "A dryer reduces grain moisture one batch at a time.",
+ "单批容量、处理速率、能耗参数": "Batch capacity, throughput, energy parameters",
+ "在处理的批次、批次含水率、干燥任务及进度": "Current batch, moisture content, drying task and progress",
+ "接收、干燥、出料": "Receive, dry, discharge",
+ "初始含水率、目标含水率、可用能源": "Initial moisture content, target moisture content, available energy",
+ "除水量、终态含水率、能耗": "Water removed, final moisture content, energy use",
+ "干燥过程中跟踪含水率与进度。出料后清空当前批次。": "The dryer tracks moisture and progress during drying. Discharge clears the current batch.",
+ "库房": "Warehouse",
+ "存放和收发具备身份的物资批次。": "A warehouse stores, receives and issues individually identified batches.",
+ "位置、容量、允许存放的物资": "Location, capacity, permitted materials",
+ "在库批次及数量、已占容量": "Stored batches, quantities, occupied capacity",
+ "入库、出库、盘点": "Receive, issue, take inventory",
+ "批次、数量、储存条件": "Batch, quantity, storage conditions",
+ "库存、剩余容量、收发记录": "Inventory, remaining capacity, transaction records",
+ "按实际出入库更新批次与占用。无收发和损耗时，库存保持不变。": "Receipts and issues update batch quantities and occupancy. Stock remains constant without transfers or losses.",
+ "水利灌溉": "Irrigation",
+ "向服务区内的地块交付灌溉水。": "The irrigation system delivers water to fields within its service area.",
+ "服务范围、流量上限、灌溉效率": "Service area, flow limit, irrigation efficiency",
+ "灌溉任务及进度、待结算水量": "Irrigation task and progress, water awaiting settlement",
+ "指定区域与灌水深度": "Specify target area and irrigation depth",
+ "区域面积、可用水量、供水时长": "Area, available water, supply duration",
+ "实际毛用水量、有效入土水量": "Gross withdrawal, effective water entering the soil",
+ "交付给农田的水量从待结算量中扣除，同一笔交付只入账一次。": "Water delivered to a field reduces the balance awaiting settlement. Each delivery counts once.",
+ "材料与消耗品": "Materials and supplies",
+ "材料库包含农药和肥料。库中定义产品规格，场景按批次记录库存与消耗。": "The library defines product specifications for fertilizers and pesticides. The scenario tracks stock and consumption by batch.",
+ "批次编号、品类、成分及含量、计量单位": "Batch ID, category, composition and concentration, unit of measure",
+ "该批次在各位置 @ 的剩余数量 @": "At each location @, the quantity remaining in the batch is @",
+ "入库、转移、领用、归还、施用": "Receive, transfer, issue, return, apply",
+ "各位置的实际调入量、调出量、施用量": "Actual inbound, outbound and applied quantities by location",
+ "各批次消耗量、剩余库存、施用记录": "Consumption by batch, remaining stock, application records",
+ "每个批次独立计量。场内转移只改变分布，无收发或消耗时库存不变。": "The scenario measures each batch separately. Transfers within the farm redistribute stock. Without receipts, issues or consumption, stock stays constant.",
+ "肥料": "Fertilizer",
+ "按批次记录肥料库存，并将实际施用量换算为氮、磷、钾的投入量。": "The scenario tracks fertilizer by batch and converts the applied mass to nitrogen, phosphorus and potassium inputs.",
+ "批次编号、肥料类型、氮磷钾质量分数、计量单位": "Batch ID, fertilizer type, N, P and K mass fractions, unit of measure",
+ "该批次在各位置 @ 的剩余质量 @": "At each location @, the mass remaining in the batch is @",
+ "剩余库存、氮磷钾投入量": "Remaining stock, nitrogen, phosphorus and potassium inputs",
+ "按实际施用质量扣减库存。氮、磷、钾投入量分别等于施用质量乘以对应的质量分数。": "The mass applied reduces inventory. Multiply that mass by each nutrient’s mass fraction to obtain its input.",
+ "农药": "Pesticide",
+ "按批次记录农药的有效成分、施用量与库存余量。": "Each batch tracks active ingredients, the amount applied and remaining stock.",
+ "批次编号、制剂类型、有效成分及含量、计量单位": "Batch ID, formulation, active ingredients and concentrations, unit of measure",
+ "实际消耗量、剩余库存、施用记录": "Actual consumption, remaining stock, application records",
+ "领用和归还改变存放位置。实际施用时才扣减该批次的总库存。": "Issuing and returning material change its storage location. Only application reduces total stock for the batch."
+};
+// Inline formulas are shared between languages. Each @ occupies the same KaTeX
+// node as in the source, so switching languages never reparses math or HTML.
+const languageButton=document.getElementById('language')
+const translatedBindings=[]
+const isEnglish=()=>document.documentElement.lang==='en'
+const local=(zh,en)=>isEnglish()?en:zh
+const localeKey='fairy2.scenario.language'
+const languageInURL=()=>new URL(location.href).searchParams.get('lang')
+const preferredLocale=()=>{
+ const arg=languageInURL()
+ if(arg==='zh'||arg==='en')return arg
+ try{return localStorage.getItem(localeKey)==='en'?'en':'zh'}catch{return 'zh'}
+}
+const searchNames=new Map()
+const t=(value)=>Object.hasOwn(words,value)?words[value]:value
+const chineseText=/[\u4e00-\u9fff]/
+function bindLanguage(){
+ const groups='.note,.desc,.meaning,.guide,.cost-intro,.scene-example p'
+ for(const node of document.querySelectorAll(groups)){
+  const zh=Array.from(node.childNodes)
+  const eq=zh.filter(x=>x.classList?.contains('katex'))
+  const original=zh.map(x=>eq.includes(x)?'@':x.textContent).join('').trim()
+  const value=t(original)
+  if(chineseText.test(value)||value.split('@').length!==eq.length+1)throw Error('Missing inline translation for '+original)
+  const term=node.querySelector('a.term')
+  const en=[]
+  let linked=false
+  value.split('@').forEach((part,i)=>{
+    if(i)en.push(eq[i-1])
+    if(!linked&&term&&/weather/i.test(part)){
+      const match=part.match(/weather/i)
+      const a=term.cloneNode(false);a.textContent=match[0]
+      en.push(part.slice(0,match.index),a,part.slice(match.index+match[0].length))
+      linked=true
+    }else if(part)en.push(part)
+  })
+  translatedBindings.push(english=>node.replaceChildren(...(english?en:zh)))
+ }
+ for(const code of document.querySelectorAll('article h1 code')){
+   const name=t(code.parentElement.firstChild.textContent.trim())
+   if(name.toLowerCase()===code.textContent.toLowerCase())code.classList.add('same-name')
+ }
+ const text=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT)
+ for(let node=text.nextNode();node;node=text.nextNode()){
+  const raw=node.data,k=raw.trim()
+  if(!chineseText.test(k)||node.parentElement.closest('script,style,.scene-svg,.katex,#elapsed,#rateNote,'+groups))continue
+  const en=raw.replace(k,t(k))
+  if(chineseText.test(en))throw Error('Missing label '+k)
+  const str=node
+  translatedBindings.push(english=>{str.data=english?en:raw})
+ }
+ for(const el of document.querySelectorAll('[title],[placeholder],[aria-label]')){
+  if(el.closest('.scene-svg'))continue
+  for(const name of ['title','placeholder','aria-label']){
+    const raw=el.getAttribute(name)
+    if(raw&&chineseText.test(raw)){
+      if(t(raw)===raw)throw Error('Missing UI label '+raw)
+      translatedBindings.push(english=>el.setAttribute(name,english?t(raw):raw))
+    }
+  }
+ }
+ for(const a of document.querySelectorAll('nav [data-key],nav [data-section]')){
+  const key=a.dataset.key||a.dataset.section
+  const label=a.dataset.section?a.textContent.trim():document.querySelector('article[data-page="'+key+'"] h1').firstChild.textContent.trim()
+  searchNames.set(key,[label,t(label),key.replaceAll('_',' ')])
+  const small=a.querySelector('small')
+  if(small){
+   const span=a.querySelector('span'),code=span.textContent
+   const translated=t(small.textContent.trim())
+   translatedBindings.push(english=>{span.textContent=english?translated:code})
+  }
+ }
+}
+function linkForLanguage(lang,hash=location.hash){
+ const url=new URL(location.href)
+ url.searchParams.set('lang',lang)
+ url.hash=hash
+ return url
+}
+function switchLanguage(lang,remember=false,first=false){
+ const english=lang==='en'
+ const spot=!first&&Array.from(document.querySelectorAll('article:not([hidden]) .scene-section,article:not([hidden]) .rulehead,article:not([hidden]) dl>div')).find(x=>{const box=x.getBoundingClientRect();return box.top<=110&&box.bottom>110})
+ const top=spot && spot.getBoundingClientRect().top
+ document.documentElement.lang=english?'en':'zh-CN'
+ for(const bind of translatedBindings)bind(english)
+ languageButton.querySelector('span').textContent=english?'中文':'English'
+ languageButton.setAttribute('lang',english?'zh-CN':'en')
+ languageButton.setAttribute('aria-label',english?'切换到中文':'Switch to English')
+ languageButton.title=english?'中文':'English'
+ if(remember)try{localStorage.setItem(localeKey,lang)}catch{}
+ if((remember||(!languageInURL()&&english))&&location.protocol!=='file:'){
+   try{history.replaceState(history.state,'',linkForLanguage(lang).href)}catch{}
+ }
+ if(first)return
+ const active=document.querySelector('nav [aria-current]')
+ const page=document.querySelector('article:not([hidden])')
+ const label=active?.dataset.section?active.textContent:page.querySelector('h1').firstChild.textContent.trim()
+ document.title=label+' · FAIRY Scenario'
+ if(spot&&scrollY>60)window.scrollBy(0,spot.getBoundingClientRect().top-top)
+ if(document.getElementById('query').value)query()
+ document.dispatchEvent(new Event('fairy-language'))
+}
+bindLanguage()
+switchLanguage(preferredLocale(),false,true)
+languageButton.addEventListener('click',()=>switchLanguage(isEnglish()?'zh':'en',true))
+window.addEventListener('popstate',()=>{
+ const lang=preferredLocale()
+ if(location.protocol!=='file:'&&(lang==='en')!==isEnglish())switchLanguage(lang)
+})
+
+const $=s=>document.querySelector(s), all=s=>Array.from(document.querySelectorAll(s))
 const tree=$('nav'),results=$('#results'), q=$('#query')
 const pages=new Map(all('article').map(p=>[p.dataset.page,p]))
 const sections=new Map(all('nav [data-section]').map(a=>[a.dataset.section,a]))
@@ -743,16 +1691,19 @@ function query(){
  let s=q.value.trim().toLowerCase().replaceAll('气象','天气')
  tree.hidden=!!s;results.hidden=!s;results.replaceChildren()
  if(!s)return
- const terms={ontology:['本体接口','本体级','状态集合','状态转移函数','state','transition'],weather:['pcse','历史再分析','历史天气','天气时间序列'],'ontology/crops':['dssat','wofost','作物生长引擎','品种参数']}
- const subterms={'scene-model':['场景配置','场景状态','场景定义','实例关系','实例集合','scenario'],'scene-transition':['场景联合转移','场景级状态转移','外部时钟','独立时钟','智能体','场景端调速','时间流速','时钟推进','clock','transition','交互规则','资源交付'],'operating-cost':['计费','运行成本','operating cost']}
- const matched=links.filter(l=>[l.dataset.key,l.textContent,...(terms[l.dataset.key]||[])].some(k=>k.toLowerCase().includes(s)))
+ const terms={ontology:['ontology interface','specifications','state space','本体接口','本体级','状态集合','状态转移函数','state','transition'],weather:['pcse','reanalysis','historical weather','历史再分析','历史天气','天气时间序列'],'ontology/crops':['dssat','wofost','作物生长引擎','品种参数']}
+ const aliases={
+  'ontology/farm':['field','plot','soil','土壤'],'ontology/human':['workers','people','labor','personnel'],'ontology/material':['materials','consumables','supplies','stock'],'ontology/equipment/uav':['uav','drone','payload','无人机'],'ontology/equipment/uav/applicator':['sprayer','applicator'],'ontology/equipment/uav/rgb':['visible light'],'ontology/equipment/combine':['harvester'],'ontology/crops/maize':['corn'],'ontology/crops/soybean':['soya','heinong 58','黑农 58'],'ontology/infrastructure':['infrastructure','facility','facilities']
+ }
+ const subterms={'scene-model':['场景配置','场景状态','场景定义','实例关系','实例集合','scenario definition','scenario state','instances','relationships'],'scene-transition':['场景联合转移','场景级状态转移','外部时钟','独立时钟','智能体','场景端调速','时间流速','时钟推进','clock','transition','交互规则','资源交付','external clock','clock rate','agent','joint state transition','transfer','interaction'],'operating-cost':['计费','费用','运行成本','operating cost','metering','billing','charges']}
+ const matched=links.filter(l=>[l.dataset.key,l.textContent,...searchNames.get(l.dataset.key),...(terms[l.dataset.key]||[]),...(aliases[l.dataset.key]||[])].some(k=>k.toLowerCase().includes(s)))
  for(const [id,l] of sections){
-   if(![l.textContent,...subterms[id]].some(term=>term.includes(s)))continue
+   if(![...searchNames.get(id),...subterms[id]].some(term=>term.toLowerCase().includes(s)))continue
    const a=document.createElement('a'),small=document.createElement('small')
-   a.href='#'+id;a.textContent=l.textContent;small.textContent='场景'
+   a.href='#'+id;a.textContent=l.textContent;small.textContent=local('场景','Scenario')
    a.append(small);results.append(a)
  }
- if(!results.childElementCount&&matched.length===0)results.textContent='没有匹配的条目'
+ if(!results.childElementCount&&matched.length===0)results.textContent=local('没有匹配的条目','No matching topics')
  for(let l of matched){
    let a=document.createElement('a')
    a.href=l.getAttribute('href')
@@ -790,7 +1741,7 @@ function go(){
  document.title=pages.get(key).querySelector('h1').firstChild.textContent.trim()+' · FAIRY Scenario'
 }
 window.addEventListener('hashchange',go)
-document.addEventListener('click',e=>{let l=e.target.closest('a');if(l&&l.hash===location.hash){e.preventDefault();go()}})
+document.addEventListener('click',e=>{let l=e.target.closest('a');if(l&&l.hash&&l.hash===location.hash){e.preventDefault();go()}})
 q.oninput=query;q.onkeydown=e=>{if(e.key==='Enter'&&q.value.trim())results.querySelector('a')?.click()}
 $('#menu').onclick=()=>drawer(!document.body.classList.contains('open'))
 $('#mask').onclick=()=>drawer(false)
@@ -802,14 +1753,16 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){if(q.value){q.value='';query()}else{q.blur();drawer(false)}}
  if(e.key==='/'&&e.target!==q&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(getComputedStyle($('#menu')).display!=='none')drawer(true);q.focus();q.select()}
 })
+let copyTimer
 $('#copy').onclick=async()=>{
- const url=sections.has(location.hash.slice(1))?location.href:location.href.split('#')[0]+'#'+$('article:not([hidden])').dataset.page
+ const hash=location.hash||'#'+$('article:not([hidden])').dataset.page
+ const url=location.protocol==='file:'?location.href.split('#')[0]+hash:linkForLanguage(isEnglish()?'en':'zh',hash).href
  let ok=false
  try{await navigator.clipboard.writeText(url);ok=true}catch{
  const t=document.createElement('textarea');t.value=url;t.style='position:fixed;top:0;left:-999px';document.body.append(t);t.select();ok=document.execCommand('copy');t.remove()
  }
- if(!ok)window.prompt('复制当前页链接',url)
- else {$('#copy span').textContent='已复制';setTimeout(()=>$('#copy span').textContent='复制链接',1500)}
+ if(!ok)window.prompt(local('复制当前页链接','Copy this page link'),url)
+ else {clearTimeout(copyTimer);$('#copy span').firstChild.data=local('已复制','Copied');$('#copy').classList.add('copied');copyTimer=setTimeout(()=>{$('#copy span').firstChild.data=local('复制链接','Copy link');$('#copy').classList.remove('copied')},1500)}
 }
 go()
 
@@ -847,7 +1800,8 @@ go()
    const day=Math.floor(elapsed),hours=Math.floor(elapsed*24)
    if(day!==lastDay)updateIndex(day)
    if(hours!==lastHour){
-    count.textContent='已过 '+day+' 天 '+String(hours%24).padStart(2,'0')+' 时'
+    const hr=String(hours%24).padStart(2,'0')
+    count.textContent=local('已过 '+day+' 天 '+hr+' 时',day+' d '+hr+' h')
     lastHour=hours
    }
    const fraction=reduced.matches?(hours%24)/24:elapsed-day
@@ -859,10 +1813,13 @@ go()
    const stamp=performance.now()
    baseDays=nowDays(stamp);anchor=stamp;rate=speed
    for(const b of controls)b.setAttribute('aria-pressed',String(b===control))
-   rateNote.textContent=(dayMs/(1000*rate))+' 秒 / 模拟日'
+   rateNote.textContent=(dayMs/(1000*rate))+local(' 秒 / 模拟日',' s / sim day')
    paint()
  }
  paint()
+ const refreshLanguage=()=>{lastHour=-1;rateNote.textContent=(dayMs/(1000*rate))+local(' 秒 / 模拟日',' s / sim day');paint()}
+ refreshLanguage()
+ document.addEventListener('fairy-language',refreshLanguage)
  window.setInterval(paint,80)
  document.addEventListener('visibilitychange',paint)
  window.addEventListener('pageshow',paint)
@@ -870,15 +1827,15 @@ go()
  const save=document.querySelector('#saveScene')
  save.onclick=()=>{
    paint()
-   const chart=panel.querySelector('.scene-svg.wide').cloneNode(true)
+   const chart=panel.querySelector(isEnglish()?'.scene-svg.wide.en':'.scene-svg.wide:not(.en)').cloneNode(true)
    chart.querySelectorAll('.hit').forEach(h=>h.remove())
    chart.querySelectorAll('a').forEach(a=>a.replaceWith(...a.childNodes))
    chart.querySelectorAll('.exit-mark').forEach(h=>h.remove())
    chart.querySelectorAll('.show-instances').forEach(btn=>btn.replaceWith(...btn.childNodes))
-   chart.querySelectorAll('.instance-action').forEach(t=>t.textContent=t.textContent.replace('查看全部','共').replace(' ›',' · 节选'))
+   chart.querySelectorAll('.instance-action').forEach(t=>t.textContent=isEnglish()?t.textContent.replace('View all ','').replace(' ›',' total'):t.textContent.replace('查看全部','共').replace(' ›',' · 节选'))
    const blob=new Blob([new XMLSerializer().serializeToString(chart)],{type:'image/svg+xml;charset=utf-8'})
    const link=document.createElement('a'),url=URL.createObjectURL(blob)
-   link.href=url;link.download='FAIRY-场景组成与时钟演进.svg';document.body.appendChild(link);link.click();link.remove()
+   link.href=url;link.download=local('FAIRY-场景组成与时钟演进.svg','FAIRY-scenario.svg');document.body.appendChild(link);link.click();link.remove()
    setTimeout(()=>URL.revokeObjectURL(url),10000)
  }
 })()
